@@ -1,0 +1,2760 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 NXT Fresh 人才培育計畫｜海外班課程（馬來西亞吉隆坡）</title>
+  <!-- Google Fonts: Inter & Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       1. CSS DESIGN TOKENS & SWISS SYSTEM VARIABLES
+       ========================================================================== */
+    :root {
+      --primary-accent: #F6AB00;
+      --primary-hover: #D99600;
+      --text-on-accent: #333333; /* Strict WCAG AAA Rule: NEVER white text on #F6AB00 */
+      --text-primary: #333333;
+      --text-secondary: #595959;
+      --bg-primary: #FFFFFF;
+      --bg-surface: #F8F9FA;
+      --bg-dark: #333333;
+      --border-subtle: #E5E7EB;
+      --container-max: 1280px;
+      --nav-height: 72px;
+      --ease-swiss: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--nav-height) + 16px);
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-primary);
+      background-color: var(--bg-primary);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      overflow-x: hidden;
+      line-height: 1.75;
+      font-size: 1rem;
+    }
+
+    /* Accessibility Focus Ring */
+    :focus-visible {
+      outline: 2px solid #333333;
+      outline-offset: 2px;
+    }
+
+    /* Typography Hierarchy */
+    .hero-h1 {
+      font-size: clamp(2.25rem, 5vw, 4.25rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .section-h2 {
+      font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+    }
+
+    .card-h3 {
+      font-size: 1.375rem;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text-primary);
+    }
+
+    .caption-tag {
+      font-size: 0.875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Layout Container & Section Rhythm */
+    .swiss-container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    @media (min-width: 1024px) {
+      .swiss-container {
+        padding-left: 40px;
+        padding-right: 40px;
+      }
+    }
+
+    .section-space {
+      padding-top: 64px;
+      padding-bottom: 64px;
+    }
+
+    @media (min-width: 1024px) {
+      .section-space {
+        padding-top: 112px;
+        padding-bottom: 112px;
+      }
+    }
+
+    /* ==========================================================================
+       2. BUTTONS & MICRO-INTERACTIONS
+       ========================================================================== */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: var(--primary-accent);
+      color: var(--text-on-accent);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px 28px;
+      border-radius: 4px;
+      border: 2px solid var(--primary-accent);
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease-swiss);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+      border-color: var(--primary-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px 28px;
+      border-radius: 4px;
+      border: 2px solid var(--text-primary);
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s var(--ease-swiss);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--text-primary);
+      color: var(--bg-primary);
+      transform: translateY(-2px);
+    }
+
+    /* Interactive Card with 2px Charcoal border & bottom 4px #F6AB00 left-to-right bar */
+    .swiss-card {
+      position: relative;
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      padding: 32px;
+      overflow: hidden;
+      transition: border-color 0.2s ease, transform 0.25s var(--ease-swiss);
+    }
+
+    .swiss-card::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 4px;
+      background-color: var(--primary-accent);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.35s var(--ease-swiss);
+    }
+
+    .swiss-card:hover {
+      border-color: var(--text-primary);
+      box-shadow: inset 0 0 0 1px var(--text-primary);
+    }
+
+    .swiss-card:hover::after {
+      transform: scaleX(1);
+    }
+
+    /* ==========================================================================
+       3. STICKY NAVBAR & READING PROGRESS BAR
+       ========================================================================== */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: var(--nav-height);
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-subtle);
+      z-index: 100;
+    }
+
+    .reading-progress {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background-color: var(--primary-accent);
+      z-index: 101;
+      transition: width 0.08s linear;
+    }
+
+    .nav-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .brand-title {
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.02em;
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 32px;
+    }
+
+    @media (min-width: 1024px) {
+      .desktop-nav {
+        display: flex;
+      }
+    }
+
+    .desktop-nav a {
+      text-decoration: none;
+      color: var(--text-primary);
+      font-size: 0.9rem;
+      font-weight: 600;
+      position: relative;
+      padding: 4px 0;
+    }
+
+    .desktop-nav a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background-color: var(--primary-accent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.25s var(--ease-swiss);
+    }
+
+    .desktop-nav a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .nav-cta {
+      padding: 10px 20px;
+      font-size: 0.875rem;
+    }
+
+    .hamburger-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 4px;
+      cursor: pointer;
+      color: var(--text-primary);
+    }
+
+    @media (min-width: 1024px) {
+      .hamburger-btn {
+        display: none;
+      }
+    }
+
+    /* Mobile Drawer */
+    .mobile-drawer {
+      position: fixed;
+      top: var(--nav-height);
+      left: 0;
+      right: 0;
+      background: var(--bg-primary);
+      border-bottom: 2px solid var(--text-primary);
+      padding: 24px;
+      display: none;
+      flex-direction: column;
+      gap: 16px;
+      z-index: 99;
+    }
+
+    .mobile-drawer.is-open {
+      display: flex;
+    }
+
+    .mobile-drawer a {
+      text-decoration: none;
+      color: var(--text-primary);
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    /* ==========================================================================
+       4. SECTION 1: HERO SECTION (12-COLUMN ASYMMETRIC + CIRCLE CUTOUT)
+       ========================================================================== */
+    .hero-section {
+      position: relative;
+      padding-top: calc(var(--nav-height) + 48px);
+      padding-bottom: 64px;
+      border-bottom: 1px solid var(--border-subtle);
+      overflow: hidden;
+    }
+
+    @media (min-width: 1024px) {
+      .hero-section {
+        padding-top: calc(var(--nav-height) + 88px);
+        padding-bottom: 112px;
+      }
+    }
+
+    /* Asymmetric Large Yellow Solid Block (Desktop >=768px; Mobile fallback 4px top bar) */
+    .hero-asymmetric-block {
+      display: none;
+    }
+
+    @media (min-width: 768px) {
+      .hero-asymmetric-block {
+        display: block;
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 34%;
+        height: 100%;
+        background-color: var(--primary-accent);
+        z-index: 0;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .hero-section {
+        border-top: 4px solid var(--primary-accent);
+      }
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .hero-grid {
+        grid-template-columns: repeat(8, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: repeat(12, 1fr);
+        gap: 48px;
+      }
+    }
+
+    .hero-copy {
+      grid-column: span 4;
+    }
+
+    @media (min-width: 768px) {
+      .hero-copy {
+        grid-column: span 4;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-copy {
+        grid-column: span 7;
+      }
+    }
+
+    .hero-tag {
+      background-color: var(--bg-surface);
+      border-left: 4px solid var(--primary-accent);
+      padding: 8px 14px;
+      color: var(--text-primary);
+      margin-bottom: 24px;
+    }
+
+    .hero-subtitle {
+      margin-top: 24px;
+      font-size: 1.0625rem;
+      color: var(--text-secondary);
+      max-width: 600px;
+      line-height: 1.8;
+    }
+
+    .hero-subtitle strong {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    .hero-cta-group {
+      margin-top: 36px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .hero-visual {
+      grid-column: span 4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    @media (min-width: 768px) {
+      .hero-visual {
+        grid-column: span 4;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-visual {
+        grid-column: span 5;
+      }
+    }
+
+    .circle-cutout-stage {
+      position: relative;
+      width: min(320px, 82vw);
+      height: min(320px, 82vw);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    @media (min-width: 768px) {
+      .circle-cutout-stage {
+        width: 360px;
+        height: 360px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .circle-cutout-stage {
+        width: 440px;
+        height: 440px;
+      }
+    }
+
+    .hero-circle-mask {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      clip-path: circle(50% at 50% 50%);
+      overflow: hidden;
+      background-color: var(--bg-surface);
+      border: 4px solid var(--bg-primary);
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-circle-mask img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    /* Minimalist 1.5px SVG Geometric Concentric Rings with Parallax */
+    .parallax-rings {
+      position: absolute;
+      inset: -28px;
+      width: calc(100% + 56px);
+      height: calc(100% + 56px);
+      z-index: 1;
+      pointer-events: none;
+      will-change: transform;
+    }
+
+    .hero-float-badge {
+      position: absolute;
+      bottom: 12px;
+      left: -8px;
+      z-index: 3;
+      background-color: var(--bg-dark);
+      color: var(--bg-primary);
+      padding: 12px 18px;
+      border-left: 4px solid var(--primary-accent);
+    }
+
+    .hero-float-badge .kicker {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--primary-accent);
+      text-transform: uppercase;
+    }
+
+    .hero-float-badge .val {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    /* ==========================================================================
+       5. SECTION 2: KEY METRICS BAR (4-COLUMN WITH 1PX DIVIDERS & COUNTERS)
+       ========================================================================== */
+    .metrics-section {
+      background-color: var(--bg-primary);
+      border-bottom: 1px solid var(--border-subtle);
+      padding-top: 48px;
+      padding-bottom: 48px;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    @media (min-width: 1024px) {
+      .metrics-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 0;
+      }
+    }
+
+    .metric-item {
+      padding: 8px 16px;
+    }
+
+    @media (min-width: 1024px) {
+      .metric-item {
+        padding: 8px 32px;
+        border-right: 1px solid var(--border-subtle);
+      }
+      .metric-item:first-child {
+        padding-left: 0;
+      }
+      .metric-item:last-child {
+        border-right: none;
+        padding-right: 0;
+      }
+    }
+
+    .metric-number-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      color: var(--text-primary);
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .metric-num {
+      font-size: clamp(2.25rem, 4vw, 3.25rem);
+      letter-spacing: -0.03em;
+    }
+
+    .metric-unit {
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .metric-accent-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--primary-accent);
+      margin-left: 4px;
+    }
+
+    .metric-label {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    /* ==========================================================================
+       6. SECTION 3: CORE FEATURES & INTERACTIVE TOOLKIT TABS
+       ========================================================================== */
+    .toolkit-section {
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-header-row {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    @media (min-width: 1024px) {
+      .section-header-row {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+        margin-bottom: 48px;
+      }
+    }
+
+    .section-header-desc {
+      max-width: 520px;
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    /* Category Tabs Bar */
+    .tabs-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 16px;
+      margin-bottom: 36px;
+    }
+
+    .tab-btn {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 4px;
+      padding: 12px 20px;
+      font-size: 0.9375rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--text-primary);
+    }
+
+    .tab-btn.is-active {
+      background-color: var(--primary-accent);
+      color: var(--text-on-accent); /* #333333 on #F6AB00 */
+      border-color: var(--primary-accent);
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.is-active {
+      display: block;
+      animation: panelFade 0.35s var(--ease-swiss);
+    }
+
+    @keyframes panelFade {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Tab 1: 3 Core Features Grid */
+    .features-3-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 1024px) {
+      .features-3-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+      }
+    }
+
+    .feature-icon-box {
+      width: 52px;
+      height: 52px;
+      border: 1px solid var(--border-subtle);
+      background-color: var(--bg-surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+
+    .feature-num-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .feature-card-body {
+      margin-top: 12px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      line-height: 1.75;
+    }
+
+    /* Tab 2: 30s Eligibility Checker */
+    .elig-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+
+    @media (min-width: 1024px) {
+      .elig-layout {
+        grid-template-columns: 7fr 5fr;
+        align-items: start;
+      }
+    }
+
+    .elig-checklist {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .elig-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      padding: 20px;
+      cursor: pointer;
+      transition: border-color 0.2s ease;
+    }
+
+    .elig-item:hover {
+      border-color: var(--text-primary);
+    }
+
+    .elig-item input[type="checkbox"] {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 22px;
+      height: 22px;
+      min-width: 22px;
+      border: 2px solid var(--text-primary);
+      border-radius: 3px;
+      background-color: var(--bg-primary);
+      margin-top: 3px;
+      cursor: pointer;
+      display: grid;
+      place-content: center;
+    }
+
+    .elig-item input[type="checkbox"]:checked {
+      background-color: var(--primary-accent);
+      border-color: var(--text-primary);
+    }
+
+    .elig-item input[type="checkbox"]:checked::before {
+      content: '✓';
+      color: var(--text-on-accent);
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    .elig-status-card {
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      padding: 32px;
+    }
+
+    .elig-status-card.is-verified {
+      background-color: var(--primary-accent);
+      color: var(--text-on-accent);
+      border-color: var(--text-primary);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      margin: 16px 0 24px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--primary-accent);
+      transition: width 0.3s var(--ease-swiss);
+    }
+
+    .elig-status-card.is-verified .progress-fill {
+      background-color: var(--text-primary);
+    }
+
+    /* Tab 3: Proposal Filename Generator & Scoring Weights */
+    .proposal-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+
+    @media (min-width: 1024px) {
+      .proposal-layout {
+        grid-template-columns: 5fr 7fr;
+        align-items: start;
+      }
+    }
+
+    .generator-box {
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      border-top: 4px solid var(--primary-accent);
+      padding: 32px;
+    }
+
+    .form-row {
+      margin-top: 18px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border-subtle);
+      border-radius: 4px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      color: var(--text-primary);
+      background-color: var(--bg-surface);
+    }
+
+    .form-input:focus {
+      border-color: var(--text-primary);
+      background-color: var(--bg-primary);
+    }
+
+    .filename-output {
+      margin-top: 20px;
+      padding: 16px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--text-primary);
+      font-family: 'Inter', monospace;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text-primary);
+      word-break: break-all;
+    }
+
+    .copy-actions {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 480px) {
+      .copy-actions {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .scoring-box {
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      padding: 32px;
+    }
+
+    .score-group-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .weight-row {
+      margin-bottom: 18px;
+    }
+
+    .weight-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 0.9375rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .weight-sub {
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+      font-weight: 400;
+    }
+
+    .weight-bar-bg {
+      width: 100%;
+      height: 10px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .weight-bar-fill {
+      height: 100%;
+      background-color: var(--primary-accent);
+    }
+
+    .weight-bar-fill.is-charcoal {
+      background-color: var(--text-primary);
+    }
+
+    /* Tab 4: Appendix 1 Task Bank */
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .filter-pill {
+      padding: 8px 16px;
+      border: 1px solid var(--border-subtle);
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      border-radius: 4px;
+      font-size: 0.875rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .filter-pill.is-active {
+      background-color: var(--text-primary);
+      color: var(--bg-primary);
+      border-color: var(--text-primary);
+    }
+
+    .tasks-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+
+    @media (min-width: 1024px) {
+      .tasks-layout {
+        grid-template-columns: 8fr 4fr;
+        align-items: start;
+      }
+    }
+
+    .tasks-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .tasks-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .task-card {
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      padding: 20px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .task-card:hover {
+      border-color: var(--text-primary);
+    }
+
+    .task-card.is-selected {
+      background-color: var(--primary-accent);
+      color: var(--text-on-accent);
+      border-color: var(--text-primary);
+    }
+
+    .task-cat-badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    .task-card.is-selected .task-cat-badge,
+    .task-card.is-selected .task-desc {
+      color: var(--text-on-accent);
+    }
+
+    .task-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .task-desc {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    .draft-basket {
+      background-color: var(--bg-primary);
+      border: 1px solid var(--text-primary);
+      padding: 24px;
+      position: sticky;
+      top: calc(var(--nav-height) + 24px);
+    }
+
+    .draft-list {
+      margin: 16px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-height: 280px;
+      overflow-y: auto;
+    }
+
+    .draft-item {
+      padding: 10px 12px;
+      background-color: var(--bg-surface);
+      border-left: 3px solid var(--primary-accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* ==========================================================================
+       7. SECTION 4: VISUAL SHOWCASE (50% WHITE / 50% BRIGHT YELLOW SPLIT BLOCK)
+       ========================================================================== */
+    .split-showcase {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    @media (min-width: 768px) {
+      .split-showcase {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .split-left-white {
+      background-color: var(--bg-primary);
+      padding: 64px 24px;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    @media (min-width: 1024px) {
+      .split-left-white {
+        padding: 112px 56px 112px 40px;
+      }
+    }
+
+    .split-left-inner {
+      width: 100%;
+      max-width: 580px;
+    }
+
+    .split-right-yellow {
+      background-color: var(--primary-accent);
+      color: var(--text-on-accent); /* Strict #333333 on #F6AB00 */
+      padding: 64px 24px;
+      display: flex;
+      justify-content: flex-start;
+    }
+
+    @media (min-width: 1024px) {
+      .split-right-yellow {
+        padding: 112px 40px 112px 56px;
+      }
+    }
+
+    .split-right-inner {
+      width: 100%;
+      max-width: 580px;
+    }
+
+    /* Timeline List in Left White Half */
+    .milestone-list {
+      margin-top: 32px;
+      border-left: 2px solid var(--text-primary);
+      padding-left: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .milestone-item {
+      position: relative;
+    }
+
+    .milestone-item::before {
+      content: '';
+      position: absolute;
+      left: -31px;
+      top: 6px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: var(--bg-primary);
+      border: 2px solid var(--text-primary);
+    }
+
+    .milestone-item.is-highlight::before {
+      background-color: var(--primary-accent);
+    }
+
+    .milestone-date {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .milestone-bonus {
+      display: inline-block;
+      background-color: var(--primary-accent);
+      color: var(--text-on-accent);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 3px;
+      margin-left: 6px;
+    }
+
+    .milestone-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2px;
+    }
+
+    .milestone-desc {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    /* Interactive 9-Day KL Explorer in Right Yellow Half */
+    .kl-header-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .kl-toggle-btn {
+      background-color: var(--text-primary);
+      color: var(--bg-primary);
+      border: none;
+      border-radius: 4px;
+      padding: 8px 14px;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .kl-notice {
+      background-color: rgba(255, 255, 255, 0.85);
+      color: var(--text-primary);
+      border-left: 4px solid var(--text-primary);
+      padding: 14px 16px;
+      font-size: 0.875rem;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .day-pills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    @media (min-width: 480px) {
+      .day-pills-grid {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    .day-pill {
+      background-color: rgba(255, 255, 255, 0.75);
+      color: var(--text-primary);
+      border: 1px solid var(--text-primary);
+      border-radius: 4px;
+      padding: 8px 6px;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .day-pill:hover {
+      background-color: var(--bg-primary);
+    }
+
+    .day-pill.is-active {
+      background-color: var(--text-primary);
+      color: var(--bg-primary);
+    }
+
+    .day-detail-card {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      border: 2px solid var(--text-primary);
+      padding: 28px;
+    }
+
+    .day-cohort-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      background-color: var(--primary-accent);
+      color: var(--text-on-accent);
+      margin-bottom: 12px;
+    }
+
+    .day-slot {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .day-slot-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+    }
+
+    .day-slot-text {
+      font-size: 0.975rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 4px;
+    }
+
+    .all-days-summary {
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      max-height: 460px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .all-days-summary.is-visible {
+      display: flex;
+    }
+
+    .summary-row-card {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      border: 1px solid var(--text-primary);
+      padding: 14px 16px;
+      font-size: 0.875rem;
+    }
+
+    /* ==========================================================================
+       8. SECTION 5: MONOCHROME PARTNER BAR + TWO-COLUMN FAQ ACCORDION
+       ========================================================================== */
+    .partner-strip {
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 36px 0;
+    }
+
+    .partner-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: flex-start;
+      justify-content: space-between;
+      color: var(--text-secondary);
+      filter: grayscale(100%);
+    }
+
+    @media (min-width: 1024px) {
+      .partner-inner {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .partner-org {
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.03em;
+    }
+
+    .regions-list {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    @media (min-width: 1024px) {
+      .faq-grid {
+        grid-template-columns: 5fr 7fr;
+        gap: 64px;
+        align-items: start;
+      }
+    }
+
+    .faq-list {
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 24px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      text-align: left;
+      cursor: pointer;
+      color: var(--text-primary);
+    }
+
+    .faq-q-text {
+      font-size: 1.0625rem;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+
+    .faq-icon {
+      width: 28px;
+      height: 28px;
+      min-width: 28px;
+      border: 1px solid var(--text-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.125rem;
+      font-weight: 700;
+      transition: transform 0.3s var(--ease-swiss), background-color 0.2s ease;
+    }
+
+    .faq-item.is-open .faq-icon {
+      background-color: var(--primary-accent);
+      transform: rotate(90deg);
+    }
+
+    .faq-answer-wrap {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.35s var(--ease-swiss);
+    }
+
+    .faq-item.is-open .faq-answer-wrap {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-answer-inner {
+      overflow: hidden;
+    }
+
+    .faq-answer-content {
+      padding-bottom: 24px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      line-height: 1.8;
+    }
+
+    .faq-answer-content ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    .faq-answer-content li {
+      margin-bottom: 6px;
+    }
+
+    /* ==========================================================================
+       9. SECTION 6: HIGH-CONTRAST FINAL CTA & 4-COLUMN FOOTER
+       ========================================================================== */
+    .final-cta-section {
+      position: relative;
+      background-color: var(--bg-dark);
+      color: var(--bg-primary);
+      overflow: hidden;
+    }
+
+    .cta-rings-decor {
+      position: absolute;
+      right: -120px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 480px;
+      height: 480px;
+      pointer-events: none;
+      opacity: 0.35;
+    }
+
+    .final-cta-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 760px;
+    }
+
+    .final-cta-title {
+      font-size: clamp(2rem, 4vw, 3.25rem);
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--bg-primary);
+      margin: 16px 0 20px;
+    }
+
+    .final-cta-desc {
+      font-size: 1.0625rem;
+      color: #D1D5DB;
+      margin-bottom: 36px;
+      line-height: 1.75;
+    }
+
+    .site-footer {
+      background-color: #262626;
+      color: #D1D5DB;
+      padding: 64px 0 40px;
+      border-top: 1px solid #404040;
+      font-size: 0.875rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid #404040;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .footer-grid {
+        grid-template-columns: 2fr 1fr 1.2fr 1.3fr;
+      }
+    }
+
+    .footer-col-title {
+      color: var(--bg-primary);
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.05em;
+      margin-bottom: 16px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      color: #D1D5DB;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--primary-accent);
+    }
+
+    .footer-bottom {
+      padding-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      color: #9CA3AF;
+      font-size: 0.8125rem;
+    }
+
+    @media (min-width: 1024px) {
+      .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    /* Toast Feedback */
+    .swiss-toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background-color: var(--bg-dark);
+      color: var(--bg-primary);
+      border-left: 4px solid var(--primary-accent);
+      padding: 14px 20px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      z-index: 200;
+      opacity: 0;
+      transform: translateY(16px);
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s var(--ease-swiss);
+    }
+
+    .swiss-toast.is-shown {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==========================================================================
+       10. SCROLL REVEAL & REDUCED MOTION ACCESSIBILITY
+       ========================================================================== */
+    .reveal-up {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 600ms var(--ease-swiss), transform 600ms var(--ease-swiss);
+    }
+
+    .reveal-up.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal-up {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .parallax-rings {
+        transform: none !important;
+      }
+      .btn-primary:hover,
+      .btn-secondary:hover {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Toast Notification -->
+  <div id="swiss-toast" class="swiss-toast" role="status" aria-live="polite"></div>
+
+  <!-- ========================================================================
+       STICKY TOP NAVBAR + 3PX #F6AB00 READING PROGRESS BAR
+       ======================================================================== -->
+  <header class="site-header">
+    <div id="reading-progress" class="reading-progress"></div>
+    <div class="swiss-container nav-inner">
+      <a href="#" class="brand-lockup" aria-label="2027 NXT Fresh 海外班課程首頁">
+        <!-- Minimalist 1.5px Geometric Concentric Rings Logo -->
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="16.5" stroke="#333333" stroke-width="1.5" />
+          <circle cx="18" cy="18" r="10" fill="#F6AB00" />
+          <circle cx="18" cy="18" r="3" fill="#333333" />
+        </svg>
+        <div>
+          <div class="brand-title">2027 NXT FRESH｜海外班</div>
+          <div class="brand-sub">溫世仁文教基金會・馬來西亞吉隆坡</div>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主導覽列">
+        <a href="#toolkit">培育核心與工具箱</a>
+        <a href="#schedule">徵選時程與吉隆坡行程</a>
+        <a href="#faq">補助與義務詳解</a>
+        <a href="#apply">立即報名</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer" class="btn-primary nav-cta">
+          立即前往報名
+        </a>
+        <button id="hamburger-btn" class="hamburger-btn" aria-label="開啟選單" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="行動版導覽選單">
+    <a href="#toolkit" class="drawer-link">培育核心與工具箱</a>
+    <a href="#schedule" class="drawer-link">徵選時程與吉隆坡行程</a>
+    <a href="#faq" class="drawer-link">補助與義務詳解</a>
+    <a href="#apply" class="drawer-link">立即報名資訊</a>
+  </nav>
+
+  <!-- ========================================================================
+       SECTION 1: HERO SECTION (12-COLUMN ASYMMETRIC + CIRCLE PHOTO CUTOUT)
+       ======================================================================== -->
+  <section class="hero-section">
+    <!-- Asymmetric Solid Yellow Block (Desktop) -->
+    <div class="hero-asymmetric-block" aria-hidden="true"></div>
+
+    <div class="swiss-container hero-grid">
+      <!-- Left Copy -->
+      <div class="hero-copy reveal-up">
+        <div class="caption-tag hero-tag">
+          <span>2020–2026 台灣班結訓學員專屬｜全英文實戰</span>
+        </div>
+
+        <h1 class="hero-h1">
+          2027 NXT Fresh<br />
+          人才培育計畫｜<br />
+          海外班課程
+        </h1>
+
+        <p class="hero-subtitle">
+          溫世仁文教基金會誠摯邀請 <strong>2020–2026 年台灣班結訓學員</strong>挑戰報名 2027 年海外班！前往<strong>馬來西亞吉隆坡</strong>，與來自<strong>香港、新加坡及馬來西亞</strong>的優秀青年跨文化交流、擔任小組長並肩實戰，完成真實企業提案任務。
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            <span>立即前往報名</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="#toolkit" class="btn-secondary">
+            <span>探索徵選攻略</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Visual: 1:1 Circular Cutout + 1.5px SVG Parallax Rings -->
+      <div class="hero-visual reveal-up">
+        <div class="circle-cutout-stage">
+          <!-- Minimalist 1.5px SVG Geometric Rings -->
+          <svg id="parallax-rings" class="parallax-rings" viewBox="0 0 500 500" fill="none" aria-hidden="true">
+            <circle cx="250" cy="250" r="244" stroke="#333333" stroke-width="1.5" />
+            <circle cx="250" cy="250" r="226" stroke="#333333" stroke-width="1.5" stroke-dasharray="8 8" />
+          </svg>
+
+          <!-- 1:1 Circular Image Cutout -->
+          <div class="hero-circle-mask">
+            <img
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=960&q=85"
+              alt="跨國青年團隊在明亮現代辦公空間進行商業策略討論"
+              onerror="this.src='https://placehold.co/800x800/F8F9FA/333333?text=2027+NXT+Fresh+KL'"
+            />
+          </div>
+
+          <div class="hero-float-badge">
+            <div class="kicker">KUALA LUMPUR, MALAYSIA</div>
+            <div class="val">2027/7/17 (六) – 7/25 (二)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 2: KEY METRICS BAR (4-COLUMN + 1PX DIVIDERS + NUMBER COUNTERS)
+       ======================================================================== -->
+  <section id="metrics-bar" class="metrics-section" aria-label="計畫核心指標">
+    <div class="swiss-container">
+      <div class="metrics-grid">
+        <div class="metric-item reveal-up">
+          <div class="metric-number-row">
+            <span class="metric-num" data-target="9">0</span>
+            <span class="metric-unit">天</span>
+            <span class="metric-num" data-target="8">0</span>
+            <span class="metric-unit">夜</span>
+            <span class="metric-accent-dot"></span>
+          </div>
+          <p class="metric-label">吉隆坡全英文實戰工作坊（7/17–7/25）</p>
+        </div>
+
+        <div class="metric-item reveal-up">
+          <div class="metric-number-row">
+            <span class="metric-num" data-target="4">0</span>
+            <span class="metric-unit">國 / 地區</span>
+            <span class="metric-accent-dot"></span>
+          </div>
+          <p class="metric-label">台灣、香港、新加坡、馬來西亞跨文化組隊</p>
+        </div>
+
+        <div class="metric-item reveal-up">
+          <div class="metric-number-row">
+            <span class="metric-num" data-target="5">0</span>
+            <span class="metric-unit">名正取</span>
+            <span class="metric-accent-dot"></span>
+          </div>
+          <p class="metric-label">擇優錄取至多 5 名（另備取 1–2 名）</p>
+        </div>
+
+        <div class="metric-item reveal-up">
+          <div class="metric-number-row">
+            <span class="metric-num" data-target="100">0</span>
+            <span class="metric-unit">% 補助</span>
+            <span class="metric-accent-dot"></span>
+          </div>
+          <p class="metric-label">來回機票、雙人住宿、午早餐及指定交通</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 3: CORE FEATURES GRID & INTERACTIVE SELECTION / PROPOSAL TOOLKIT
+       ======================================================================== -->
+  <section id="toolkit" class="toolkit-section section-space">
+    <div class="swiss-container">
+      <div class="section-header-row reveal-up">
+        <div>
+          <span class="caption-tag" style="color: var(--text-secondary); margin-bottom: 10px;">
+            PROGRAM ARCHITECTURE &amp; TOOLKIT
+          </span>
+          <h2 class="section-h2">三大培育核心與徵選互動工具箱</h2>
+        </div>
+        <p class="section-header-desc">
+          結合線上 4C 課程、PBL 工作坊與海外企業真實議題實戰。切換下方頁籤，完成資格快篩、一鍵生成標準計畫書檔名並挑選回饋任務靈感。
+        </p>
+      </div>
+
+      <!-- Interactive Category Tabs -->
+      <div class="tabs-nav" role="tablist" aria-label="計畫核心與工具分類">
+        <button class="tab-btn is-active" role="tab" aria-selected="true" data-tab="tab-core">三大培育核心</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="tab-elig">30秒資格快篩</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="tab-proposal">計畫書檔名生成器 ＆ 評分權重</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="tab-tasks">溫叨社群回饋靈感庫</button>
+      </div>
+
+      <!-- TAB 1: 三大培育核心 -->
+      <div id="tab-core" class="tab-panel is-active" role="tabpanel">
+        <div class="features-3-grid">
+          <article class="swiss-card">
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="1.5">
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="3" />
+                <line x1="12" y1="3" x2="12" y2="6" />
+              </svg>
+            </div>
+            <span class="feature-num-tag">OBJECTIVE 01 // CAREER ANCHORING</span>
+            <h3 class="card-h3">深化實務能力，定錨職涯發展</h3>
+            <p class="feature-card-body">
+              透過 4C 線上課程、PBL 線上工作坊與企業真實議題提案，協助具潛力的學員在模擬真實企業情境的學習場域中驗證自身能力，進而建立更清晰的職涯發展方向與目標。
+            </p>
+          </article>
+
+          <article class="swiss-card">
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="1.5">
+                <circle cx="12" cy="12" r="9" />
+                <ellipse cx="12" cy="12" rx="4" ry="9" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+              </svg>
+            </div>
+            <span class="feature-num-tag">OBJECTIVE 02 // GLOBAL LEADERSHIP</span>
+            <h3 class="card-h3">拓展全球視野，培育跨文化領導力</h3>
+            <p class="feature-card-body">
+              赴馬來西亞參與文化體驗、企業參訪與課程交流，並擔任小組長帶領台、港、星、馬團隊完成實體課程任務，透過跨文化團隊合作與分享共同成長。
+            </p>
+          </article>
+
+          <article class="swiss-card">
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="1.5">
+                <path d="M12 21a9 9 0 1 0-9-9" />
+                <polyline points="3 8 3 12 7 12" />
+                <circle cx="12" cy="12" r="2.5" />
+              </svg>
+            </div>
+            <span class="feature-num-tag">OBJECTIVE 03 // SOCIAL IMPACT</span>
+            <h3 class="card-h3">實踐公益回饋，延續社會影響力</h3>
+            <p class="feature-card-body">
+              秉持取之於社會、用之於社會的精神，參與海外班之學員返台後須回饋基金會 40 小時公益服務時數，延續海外學習成果並持續貢獻社群價值。
+            </p>
+          </article>
+        </div>
+      </div>
+
+      <!-- TAB 2: 30秒資格快篩 -->
+      <div id="tab-elig" class="tab-panel" role="tabpanel">
+        <div class="elig-layout">
+          <div class="elig-checklist">
+            <label class="elig-item">
+              <input type="checkbox" class="elig-cb" />
+              <div>
+                <strong>1. 結訓學員身分資格</strong>
+                <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 4px;">
+                  為 2020–2026 NXT Fresh 計畫結訓學員（優先遴選未參加過海外班課程之結訓學員；曾參加過海外班者，若經複審取得初步錄取資格後，須扣抵 3 點溫叨社群積分方可成為正式學員）。
+                </p>
+              </div>
+            </label>
+
+            <label class="elig-item">
+              <input type="checkbox" class="elig-cb" />
+              <div>
+                <strong>2. 全英文實戰溝通能力</strong>
+                <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 4px;">
+                  海外班課程採全英文方式進行，具備良好英語表達、溝通及書寫能力。
+                </p>
+              </div>
+            </label>
+
+            <label class="elig-item">
+              <input type="checkbox" class="elig-cb" />
+              <div>
+                <strong>3. 跨文化經驗分享與協作意願</strong>
+                <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 4px;">
+                  願意分享個人過往參與計畫經驗，並積極與海外班學員互動及共同完成課程任務。
+                </p>
+              </div>
+            </label>
+
+            <label class="elig-item">
+              <input type="checkbox" class="elig-cb" />
+              <div>
+                <strong>4. 承諾履行錄取後相關義務</strong>
+                <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 4px;">
+                  願意配合繳交保證金、全程參與線上培訓與行前會議，並於返台後完成社群分享、心得報告及 40 小時公益服務。
+                </p>
+              </div>
+            </label>
+          </div>
+
+          <div id="elig-status-card" class="elig-status-card">
+            <span class="caption-tag">ELIGIBILITY CHECK</span>
+            <h3 class="card-h3" style="margin-top: 8px;" id="elig-status-title">請勾選左側 4 項報名條件</h3>
+            <div class="progress-track">
+              <div id="elig-progress-fill" class="progress-fill"></div>
+            </div>
+            <p id="elig-status-desc" style="font-size: 0.9375rem; margin-bottom: 24px;">
+              目前完成進度：<strong id="elig-count-text">0 / 4 項</strong>。全部確認後將為您解鎖報名直通連結。
+            </p>
+            <a id="elig-cta-btn" href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="width: 100%;">
+              前往填寫線上報名表單 →
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: 計畫書檔名生成器 & 評分權重 -->
+      <div id="tab-proposal" class="tab-panel" role="tabpanel">
+        <div class="proposal-layout">
+          <!-- File Name Generator -->
+          <div class="generator-box">
+            <span class="caption-tag">PDF SUBMISSION HELPER</span>
+            <h3 class="card-h3" style="margin-top: 8px;">計畫書檔名一鍵生成器</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 8px;">
+              報名表單送出後，請於 <strong>3月28日（日）23:59 前</strong>將單一 PDF 檔案 Email 至官方信箱，準時提交即可獲得 <strong>1 點積分</strong>。
+            </p>
+
+            <div class="form-row">
+              <label for="input-fullname" class="form-label">完整姓名</label>
+              <input type="text" id="input-fullname" class="form-input" placeholder="溫世仁" />
+            </div>
+
+            <div class="form-row">
+              <label for="input-date" class="form-label">繳交日期（YYYYMMDD）</label>
+              <input type="text" id="input-date" class="form-input" value="20270325" maxlength="8" />
+            </div>
+
+            <div class="filename-output" id="generated-filename">2027海外班計畫書_溫世仁_20270325.pdf</div>
+
+            <div class="copy-actions">
+              <button type="button" id="copy-filename-btn" class="btn-primary" style="padding: 12px 16px; font-size: 0.875rem;">
+                一鍵複製檔名
+              </button>
+              <button type="button" id="copy-email-btn" class="btn-secondary" style="padding: 12px 16px; font-size: 0.875rem;">
+                複製收件信箱
+              </button>
+            </div>
+            <p style="font-size: 0.8125rem; color: var(--text-secondary); margin-top: 12px;">
+              收件信箱：<strong>nxtfresh@saylingwen.org</strong>
+            </p>
+          </div>
+
+          <!-- Scoring Weights Breakdown -->
+          <div class="scoring-box">
+            <div class="score-group-title">初審書面評選標準（擇優至多前 12 名進複審）</div>
+
+            <div class="weight-row">
+              <div class="weight-header">
+                <span>1. 自我提名 <span class="weight-sub">（500字以上：自介、參與動機、返台分享規劃）</span></span>
+                <span>35%</span>
+              </div>
+              <div class="weight-bar-bg"><div class="weight-bar-fill" style="width: 35%;"></div></div>
+            </div>
+
+            <div class="weight-row">
+              <div class="weight-header">
+                <span>2. 回饋溫叨社群承諾 <span class="weight-sub">（500字以上：具體行動與帶動校友規劃）</span></span>
+                <span>25%</span>
+              </div>
+              <div class="weight-bar-bg"><div class="weight-bar-fill" style="width: 25%;"></div></div>
+            </div>
+
+            <div class="weight-row">
+              <div class="weight-header">
+                <span>3. 背景知識整理 <span class="weight-sub">（500字以上：馬來西亞文化及就業市場理解）</span></span>
+                <span>25%</span>
+              </div>
+              <div class="weight-bar-bg"><div class="weight-bar-fill" style="width: 25%;"></div></div>
+            </div>
+
+            <div class="weight-row">
+              <div class="weight-header">
+                <span>4. 英文能力證明文件 <span class="weight-sub">（近三年 TOEIC / IELTS / TOEFL 等，無可免附）</span></span>
+                <span>15%</span>
+              </div>
+              <div class="weight-bar-bg"><div class="weight-bar-fill" style="width: 15%;"></div></div>
+            </div>
+
+            <div class="weight-row" style="margin-bottom: 28px;">
+              <div class="weight-header">
+                <span>加分項目 <span class="weight-sub">（學生領袖、產業社群活躍或個人品牌證明，無可免附）</span></span>
+                <span>額外 +10%</span>
+              </div>
+              <div class="weight-bar-bg"><div class="weight-bar-fill is-charcoal" style="width: 10%;"></div></div>
+            </div>
+
+            <div class="score-group-title">複審面試評選標準（擇優至多 5 名正取、1–2 名備取）</div>
+
+            <div class="weight-row">
+              <div class="weight-header">
+                <span>英文能力（英文面談）<span class="weight-sub">（詞彙靈活度、互動自信、口語流暢與邏輯清晰度）</span></span>
+                <span>60%</span>
+              </div>
+              <div class="weight-bar-bg"><div class="weight-bar-fill" style="width: 60%;"></div></div>
+            </div>
+
+            <div class="weight-row" style="margin-bottom: 12px;">
+              <div class="weight-header">
+                <span>參與認知度（中文面談）<span class="weight-sub">（動機真誠度、議題理解、過往問題解決實例）</span></span>
+                <span>40%</span>
+              </div>
+              <div class="weight-bar-bg"><div class="weight-bar-fill is-charcoal" style="width: 40%;"></div></div>
+            </div>
+
+            <p style="font-size: 0.85rem; color: var(--text-secondary); background: var(--bg-surface); padding: 12px 14px; border-left: 3px solid var(--text-primary);">
+              <strong>情境面試說明：</strong>考量本屆海外班採企業實務出題機制，複審亦包含個案分析與團體討論，全面評估問題解決與團隊領導潛力。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: 溫叨社群回饋靈感庫 (附件一) -->
+      <div id="tab-tasks" class="tab-panel" role="tabpanel">
+        <div class="filter-pills" role="group" aria-label="篩選回饋任務類別">
+          <button type="button" class="filter-pill is-active" data-cat="all">全部 (11)</button>
+          <button type="button" class="filter-pill" data-cat="計畫推廣">計畫推廣</button>
+          <button type="button" class="filter-pill" data-cat="社群策劃">社群策劃</button>
+          <button type="button" class="filter-pill" data-cat="志願導師">志願導師</button>
+          <button type="button" class="filter-pill" data-cat="企業媒合">企業媒合</button>
+        </div>
+
+        <div class="tasks-layout">
+          <div id="tasks-grid" class="tasks-grid"></div>
+
+          <aside class="draft-basket" aria-label="已選回饋任務草稿清單">
+            <span class="caption-tag">PROPOSAL DRAFT LIST</span>
+            <h3 class="card-h3" style="margin-top: 6px;">我的 40 小時回饋靈感</h3>
+            <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 6px;">
+              點擊左側卡片加入清單，一鍵複製作為撰寫「500字以上回饋承諾」的素材。
+            </p>
+            <div id="draft-list" class="draft-list">
+              <p style="font-size: 0.85rem; color: var(--text-secondary); padding: 16px 0;">尚未挑選任務卡片。</p>
+            </div>
+            <button type="button" id="copy-draft-btn" class="btn-primary" style="width: 100%; padding: 12px 16px; font-size: 0.875rem;">
+              一鍵複製已選靈感清單
+            </button>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 4: VISUAL SHOWCASE (50% PURE WHITE / 50% VIBRANT YELLOW SPLIT)
+       ======================================================================== -->
+  <section id="schedule" class="split-showcase" aria-label="徵選培育時程與吉隆坡九日行程">
+    <!-- Left 50% Pure White: Selection & 3-Stage Training Milestones -->
+    <div class="split-left-white">
+      <div class="split-left-inner reveal-up">
+        <span class="caption-tag" style="color: var(--text-secondary);">TIMELINE &amp; MILESTONES</span>
+        <h2 class="section-h2" style="margin-top: 8px;">徵選時程與三階段培育</h2>
+        <p style="color: var(--text-secondary); margin-top: 12px;">
+          從線上申請、雙語複審到線上基礎培訓，循序漸進備戰馬來西亞實戰工作坊。
+        </p>
+
+        <div class="milestone-list">
+          <div class="milestone-item">
+            <div class="milestone-date">3月2日（二）– 3月21日（日）23:59 止</div>
+            <div class="milestone-title">線上報名表單填寫</div>
+            <div class="milestone-desc">填寫個人基本資料，一旦送出後未來即無法再做任何更動。</div>
+          </div>
+
+          <div class="milestone-item is-highlight">
+            <div class="milestone-date">
+              3月2日（二）– 3月28日（日）23:59 止
+              <span class="milestone-bonus">準時提交贈 1 點積分</span>
+            </div>
+            <div class="milestone-title">初審 PDF 計畫書 Email 繳交</div>
+            <div class="milestone-desc">寄至 nxtfresh@saylingwen.org，以本會信箱收件時間為主，逾時不採計。</div>
+          </div>
+
+          <div class="milestone-item">
+            <div class="milestone-date">4月16日（五）</div>
+            <div class="milestone-title">初審通過公告</div>
+            <div class="milestone-desc">依初審成績排序，擇優錄取至多前 12 位學員進入複審。</div>
+          </div>
+
+          <div class="milestone-item is-highlight">
+            <div class="milestone-date">4月24日（六）09:30 – 16:30（請預留時段）</div>
+            <div class="milestone-title">實體複審面試</div>
+            <div class="milestone-desc">地點：溫世仁文教基金會（台北市樂群二路 267 號 7 樓）。</div>
+          </div>
+
+          <div class="milestone-item">
+            <div class="milestone-date">4月28日（三）</div>
+            <div class="milestone-title">初步錄取公告</div>
+            <div class="milestone-desc">擇優錄取至多前 5 位正取學員，另增列 1–2 位候補學員。</div>
+          </div>
+
+          <div class="milestone-item">
+            <div class="milestone-date">5月12日（五）– 6月13日（日）</div>
+            <div class="milestone-title">基礎培育｜4C 線上課程</div>
+            <div class="milestone-desc">於數位學習平台自主學習職場基礎態度、能力與價值創造。</div>
+          </div>
+
+          <div class="milestone-item">
+            <div class="milestone-date">5月19日、5月26日、6月2日（三）18:30 – 21:30</div>
+            <div class="milestone-title">基礎培育｜PBL 線上工作坊（須全程參與）</div>
+            <div class="milestone-desc">於 Teams 會議室進行，學習理解企業痛點並系統化轉化為商業方案。</div>
+          </div>
+
+          <div class="milestone-item is-highlight">
+            <div class="milestone-date">7月17日（六）– 7月25日（二）共計 9 天 8 夜</div>
+            <div class="milestone-title">進階培育｜馬來西亞吉隆坡實戰工作坊</div>
+            <div class="milestone-desc">跨國組隊完成企業議題分析、使用者洞察、方案設計與最終提案發表。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right 50% Vibrant Yellow (#F6AB00 with #333333 high-contrast text) -->
+    <div class="split-right-yellow">
+      <div class="split-right-inner reveal-up">
+        <div class="kl-header-bar">
+          <div>
+            <span class="caption-tag" style="color: #333333;">9 DAYS 8 NIGHTS IN KUALA LUMPUR</span>
+            <h2 class="section-h2" style="margin-top: 6px; color: #333333;">吉隆坡 9 日實戰行程</h2>
+          </div>
+          <button type="button" id="toggle-all-days-btn" class="kl-toggle-btn">
+            檢視完整 9 日總表
+          </button>
+        </div>
+
+        <div class="kl-notice">
+          <strong>四國會師節點提醒：</strong>Day 1 至 Day 2 下午活動<strong>僅安排台灣學員參與</strong>；海外學員（香港、新加坡、馬來西亞）將於 <strong>Day 2 晚上起</strong>正式加入至 Day 9 之課程與活動。（實際行程以行前會議通知為準）
+        </div>
+
+        <!-- Single Day Selector -->
+        <div id="single-day-explorer">
+          <div class="day-pills-grid" id="day-pills-grid"></div>
+          <div class="day-detail-card" id="day-detail-card"></div>
+        </div>
+
+        <!-- Full 9-Day Summary List -->
+        <div id="all-days-summary" class="all-days-summary"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 5: MONOCHROME PARTNER BAR + TWO-COLUMN INTERACTIVE FAQ ACCORDION
+       ======================================================================== -->
+  <div class="partner-strip">
+    <div class="swiss-container partner-inner">
+      <div class="partner-org">
+        主辦單位｜財團法人溫世仁文教基金會 SAYLING WEN CULTURAL &amp; EDUCATIONAL FOUNDATION
+      </div>
+      <div class="regions-list" aria-label="參與國家與地區">
+        <span>參與地區：</span>
+        <span>TAIWAN</span>
+        <span>・</span>
+        <span>HONG KONG</span>
+        <span>・</span>
+        <span>SINGAPORE</span>
+        <span>・</span>
+        <span>MALAYSIA</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="faq" class="section-space" style="background-color: var(--bg-primary);">
+    <div class="swiss-container faq-grid">
+      <div class="reveal-up">
+        <span class="caption-tag" style="color: var(--text-secondary);">SUBSIDY &amp; OBLIGATIONS</span>
+        <h2 class="section-h2" style="margin-top: 10px;">補助規範與錄取義務詳解</h2>
+        <p style="color: var(--text-secondary); margin-top: 16px; line-height: 1.8;">
+          基金會提供完整海外學習旅費與食宿支持，同時期許正式學員秉持承諾完成線上培訓、返台分享與 40 小時公益回饋。點擊右側問題展開完整條文說明。
+        </p>
+      </div>
+
+      <div class="faq-list reveal-up">
+        <!-- FAQ 1 -->
+        <div class="faq-item is-open">
+          <button type="button" class="faq-trigger" aria-expanded="true">
+            <span class="faq-q-text">1. 基金會全額補助包含哪些項目？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer-content">
+                本會僅補助活動期間所需費用（不包含個人旅遊及相關衍生花費），包含以下四大項目：
+                <ul>
+                  <li>馬來西亞－台灣來回經濟艙機票（含行李托運）。</li>
+                  <li>馬來西亞旅館住宿（含早餐），兩人雙床型（依性別分開）。</li>
+                  <li>馬來西亞活動期間（Day 2 – Day 8）午餐。</li>
+                  <li>馬來西亞當地機場－住宿、文化體驗、企業參訪地點間之交通費用（依實際情況為主）。</li>
+                </ul>
+                <p style="margin-top: 8px;"><strong>※ 規範提醒：</strong>所有內容均依本會安排，包含航班日期及行程（團進團出）、住宿地點等，無法接受任何加價升等房間或航班、更動住宿及航班日期等個人要求。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span class="faq-q-text">2. 錄取後 8,000 元保證金如何繳交與退還？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer-content">
+                每位初步錄取學員均需於指定日期前回覆確認參與並繳交<strong>新台幣 8,000 元保證金</strong>（未能於指定日期前繳交則失去錄取資格並遞延候補學員）。一旦確認參與並繳交保證金即成為正式學員，本會將立即支付相關費用。
+                <ul>
+                  <li><strong>退還條件：</strong>本會將於學員完整參與活動，且完成返台 3 篇社群心得與 1,000 字圖文報告後於指定日期返還保證金。</li>
+                  <li><strong>不予退還：</strong>若日後因個人因素（含生病、臨時事故等其他非本會所致之原因）取消參與或無完整參與活動至返台者，恕不退還保證金。</li>
+                  <li><strong>不可抗力：</strong>若活動因天災、戰爭、特殊傳染性疾病等不可抗力因素取消，本會將退還保證金。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span class="faq-q-text">3. 錄取後必須參與哪些線上培訓與行前會議？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer-content">
+                每位正式學員均需加入各班別 LINE 群組、配合預備前置作業與當地活動協助，並全程參與以下線上會議：
+                <ul>
+                  <li><strong>線上工作坊日期：</strong>5月19日（三）、5月26日（三）、6月2日（三）晚間 18:30 – 21:30。</li>
+                  <li><strong>線上行前會議日期：</strong>預計於 6月21日（一）至 6月25日（五）中午 12:00 – 13:00，屆時將於 LINE 群組中調查全體可以參與的時間。</li>
+                </ul>
+                <p style="margin-top: 8px;">另本會將提供每位正式學員「錄取參與證明」，以作為向學校或企業請假之用途。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span class="faq-q-text">4. 返台後需要完成哪些社群分享與心得義務？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer-content">
+                每位正式學員於活動結束返台後，需完成以下兩項指定任務（作為保證金返還依據）：
+                <ul>
+                  <li><strong>公開社群貼文：</strong>在 FB 或 IG 公開分享「課程活動交流」、「文化體驗」及「企業參訪」，共計 <strong>3 篇不同主題的心得貼文（非限時動態）</strong>，並標記溫世仁文教基金會的社群媒體。</li>
+                  <li><strong>圖文心得報告：</strong>繳交 <strong>1,000 字以上</strong>圖文心得報告（格式不限），包含學習感想及如何應用在後續職場等內容。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span class="faq-q-text">5. 40 小時公益服務時數如何計算與執行？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer-content">
+                獲正式錄取學員，於完整參與海外班活動返臺後，須承諾回饋基金會公益服務時數<strong>至少 40 小時</strong>，並投入於「溫叨社群回饋任務」（涵蓋 NXT Fresh Program 推廣、社群網絡與活動策劃、志願服務與導師傳承、企業合作與專案推動等四大領域），本會保留對本條文之最終解釋及決議權。
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 6: HIGH-CONTRAST FINAL CTA (#333333) & 4-COLUMN FOOTER
+       ======================================================================== -->
+  <section id="apply" class="final-cta-section section-space">
+    <!-- Subtle 1.5px #F6AB00 Geometric Ring Accents -->
+    <svg class="cta-rings-decor" viewBox="0 0 480 480" fill="none" aria-hidden="true">
+      <circle cx="240" cy="240" r="230" stroke="#F6AB00" stroke-width="1.5" />
+      <circle cx="240" cy="240" r="175" stroke="#F6AB00" stroke-width="1.5" stroke-dasharray="6 6" />
+      <circle cx="240" cy="240" r="110" stroke="#F6AB00" stroke-width="1.5" />
+    </svg>
+
+    <div class="swiss-container">
+      <div class="final-cta-inner reveal-up">
+        <span class="caption-tag" style="color: var(--primary-accent);">EXPLORE MALAYSIA · 2027 COHORT</span>
+        <h2 class="final-cta-title">探索馬來西亞，開啟您的海外學習之旅！</h2>
+        <p class="final-cta-desc">
+          線上報名截止：<strong>3月21日（日）23:59</strong>（送出後無法更動）｜計畫書繳交截止：<strong>3月28日（日）23:59</strong>（準時提交獲 1 點積分）。正取名額至多 5 名，立即行動！
+        </p>
+        <a href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer" class="btn-primary">
+          <span>立即填寫報名表單 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="swiss-container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-col-title">2027 NXT Fresh 人才培育計畫｜海外班</div>
+          <p style="line-height: 1.7; max-width: 340px;">
+            財團法人溫世仁文教基金會主辦，結合海內外資源與合作企業實務議題，培育具備跨文化領導力與實戰解題力之青年人才。
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-col-title">快速導覽</div>
+          <ul class="footer-links">
+            <li><a href="#toolkit">三大培育核心</a></li>
+            <li><a href="#toolkit">計畫書檔名生成器</a></li>
+            <li><a href="#schedule">徵選時程與吉隆坡行程</a></li>
+            <li><a href="#faq">補助規範與義務 FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">計畫書繳交與聯絡信箱</div>
+          <ul class="footer-links">
+            <li><a href="mailto:nxtfresh@saylingwen.org">nxtfresh@saylingwen.org</a></li>
+            <li><a href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer">線上報名表單連結 ↗</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">複審面試場地資訊</div>
+          <p style="line-height: 1.7;">
+            溫世仁文教基金會<br />
+            台北市樂群二路 267 號 7 樓<br />
+            面試日期：2027/4/24（六）09:30–16:30
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>*本會保有最終修改、變更、活動解釋及取消本活動之權利，若有相關異動將會另行通知。</p>
+        <p>© 2027 財團法人溫世仁文教基金會 Sayling Wen Cultural &amp; Educational Foundation</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       MODULAR JAVASCRIPT (INTERACTIVITY, PARALLAX, COUNTERS, TOOLS)
+       ======================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // Utility: Toast Banner & Safe Clipboard Copy
+      const toastEl = document.getElementById('swiss-toast');
+      let toastTimeout;
+
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('is-shown');
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          toastEl.classList.remove('is-shown');
+        }, 2600);
+      }
+
+      function copyText(text, label) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(label);
+        } catch (err) {
+          showToast('請手動選取並複製文字');
+        }
+        document.body.removeChild(ta);
+      }
+
+      // 1. Reading Progress Bar & Desktop Geometric Parallax
+      const progressBar = document.getElementById('reading-progress');
+      const parallaxRings = document.getElementById('parallax-rings');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function handleScroll() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        progressBar.style.width = progress + '%';
+
+        if (!prefersReducedMotion && parallaxRings && window.innerWidth >= 1024) {
+          const offset = Math.max(-20, Math.min(20, (scrollTop - 150) * 0.05));
+          parallaxRings.style.transform = `translateY(${offset}px)`;
+        }
+      }
+
+      window.addEventListener('scroll', handleScroll, { passive: true });
+      handleScroll();
+
+      // 2. Mobile Hamburger Drawer
+      const hamburgerBtn = document.getElementById('hamburger-btn');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+
+      hamburgerBtn.addEventListener('click', () => {
+        const isOpen = mobileDrawer.classList.toggle('is-open');
+        hamburgerBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      document.querySelectorAll('.drawer-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileDrawer.classList.remove('is-open');
+          hamburgerBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // 3. Scroll Fade-Up Reveal & Number Counters
+      const revealEls = document.querySelectorAll('.reveal-up');
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+      revealEls.forEach((el) => revealObserver.observe(el));
+
+      // Animated Number Counters (1500ms)
+      let countersStarted = false;
+      const metricsBar = document.getElementById('metrics-bar');
+      const counterObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting && !countersStarted) {
+              countersStarted = true;
+              const nums = document.querySelectorAll('.metric-num');
+              const duration = prefersReducedMotion ? 0 : 1500;
+              const startTime = performance.now();
+
+              function step(now) {
+                const elapsed = now - startTime;
+                const t = duration === 0 ? 1 : Math.min(1, elapsed / duration);
+                const easeOut = 1 - Math.pow(1 - t, 3);
+                nums.forEach((el) => {
+                  const target = parseInt(el.dataset.target, 10);
+                  el.textContent = Math.round(target * easeOut);
+                });
+                if (t < 1) requestAnimationFrame(step);
+              }
+              requestAnimationFrame(step);
+              counterObserver.disconnect();
+            }
+          });
+        },
+        { threshold: 0.25 }
+      );
+      if (metricsBar) counterObserver.observe(metricsBar);
+
+      // 4. Section 3 Category Tabs
+      const tabBtns = document.querySelectorAll('.tab-btn');
+      const tabPanels = document.querySelectorAll('.tab-panel');
+
+      tabBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.dataset.tab;
+          tabBtns.forEach((b) => {
+            b.classList.remove('is-active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          tabPanels.forEach((p) => p.classList.remove('is-active'));
+
+          btn.classList.add('is-active');
+          btn.setAttribute('aria-selected', 'true');
+          document.getElementById(targetId).classList.add('is-active');
+        });
+      });
+
+      // 5. Tab 2: 30s Eligibility Checker
+      const eligCbs = document.querySelectorAll('.elig-cb');
+      const eligCard = document.getElementById('elig-status-card');
+      const eligTitle = document.getElementById('elig-status-title');
+      const eligFill = document.getElementById('elig-progress-fill');
+      const eligCountText = document.getElementById('elig-count-text');
+
+      eligCbs.forEach((cb) => {
+        cb.addEventListener('change', () => {
+          const checked = document.querySelectorAll('.elig-cb:checked').length;
+          eligCountText.textContent = `${checked} / 4 項`;
+          eligFill.style.width = `${(checked / 4) * 100}%`;
+
+          if (checked === 4) {
+            eligCard.classList.add('is-verified');
+            eligTitle.textContent = '恭喜！你完全符合 2027 海外班報名資格';
+          } else {
+            eligCard.classList.remove('is-verified');
+            eligTitle.textContent = '請勾選左側 4 項報名條件';
+          }
+        });
+      });
+
+      // 6. Tab 3: Proposal Filename Generator
+      const inputName = document.getElementById('input-fullname');
+      const inputDate = document.getElementById('input-date');
+      const outputFilename = document.getElementById('generated-filename');
+
+      function updateFilename() {
+        const cleanName = inputName.value.trim() || '溫世仁';
+        const cleanDate = inputDate.value.trim().replace(/[^0-9]/g, '') || '20270325';
+        outputFilename.textContent = `2027海外班計畫書_${cleanName}_${cleanDate}.pdf`;
+      }
+
+      inputName.addEventListener('input', updateFilename);
+      inputDate.addEventListener('input', updateFilename);
+
+      document.getElementById('copy-filename-btn').addEventListener('click', () => {
+        copyText(outputFilename.textContent, `已複製檔名：${outputFilename.textContent}`);
+      });
+
+      document.getElementById('copy-email-btn').addEventListener('click', () => {
+        copyText('nxtfresh@saylingwen.org', '已複製信箱：nxtfresh@saylingwen.org');
+      });
+
+      // 7. Tab 4: Appendix 1 Task Bank
+      const tasksData = [
+        { id: 1, cat: '計畫推廣', title: '推廣 NXT Fresh Program', desc: '透過社群媒體、溫叨網絡及企業資源，協助基金會進行招生宣傳，提升計畫報名人數與計畫公益效力。' },
+        { id: 2, cat: '計畫推廣', title: '社群擴展與計畫曝光', desc: '運用個人影響力在社群平台、校園組織、企業內部等場域，提升計畫能見度，吸引更多優秀學員參與。' },
+        { id: 3, cat: '計畫推廣', title: '人物故事分享', desc: '親自分享參與 NXT Fresh Program 的成長與收穫，提升計畫的公信力與吸引力。' },
+        { id: 4, cat: '社群策劃', title: '策劃溫拼友聚會與社群交流活動', desc: '協助組織或協助舉辦線上/線下溫拼友交流活動，促進溫拼友情感連結與專業合作。' },
+        { id: 5, cat: '社群策劃', title: '建立專業交流平台', desc: '親自在溫叨社群平台上分享職涯發展、創業經驗、學習心得，維運專業學習交流社群。' },
+        { id: 6, cat: '社群策劃', title: '促進溫拼友互動', desc: '帶動鼓勵溫拼友在社群平台上分享職涯成長、學習心得等內容。' },
+        { id: 7, cat: '志願導師', title: '擔任基金會活動志工', desc: '協助基金會主辦的頒獎典禮、論壇、工作坊、選拔評選等活動，支援現場運作。' },
+        { id: 8, cat: '志願導師', title: '導師 / 經驗傳承', desc: '協助擔任計畫學員的導師或職涯夥伴，提供專業指導、求職建議、職涯發展方向，幫助學員更快適應職場。' },
+        { id: 9, cat: '企業媒合', title: '媒合企業資源', desc: '協助引薦任職企業與基金會合作，包括企業參訪、業界導師計畫、職缺媒合等。' },
+        { id: 10, cat: '企業媒合', title: '促成企業合作', desc: '協助引薦具有社會影響力的企業，促成基金會與企業在人才培育、創新專案上的合作。' },
+        { id: 11, cat: '企業媒合', title: '產學合作與實習機會', desc: '協助引薦企業與基金會合作，為學員提供企業實習、專案合作等學習機會。' }
+      ];
+
+      let activeTaskCat = 'all';
+      const selectedTaskIds = new Set();
+      const tasksGridEl = document.getElementById('tasks-grid');
+      const draftListEl = document.getElementById('draft-list');
+
+      function renderTasksGrid() {
+        const filtered = activeTaskCat === 'all' ? tasksData : tasksData.filter((t) => t.cat === activeTaskCat);
+        tasksGridEl.innerHTML = filtered
+          .map((t) => {
+            const isSel = selectedTaskIds.has(t.id);
+            return `
+              <div class="task-card ${isSel ? 'is-selected' : ''}" data-id="${t.id}" tabindex="0" role="button" aria-pressed="${isSel}">
+                <div>
+                  <div class="task-cat-badge">${t.cat}</div>
+                  <div class="task-title">${t.title}</div>
+                  <p class="task-desc">${t.desc}</p>
+                </div>
+                <div style="margin-top: 14px; font-size: 0.8125rem; font-weight: 700;">
+                  ${isSel ? '✓ 已加入右側清單' : '+ 點擊加入清單'}
+                </div>
+              </div>
+            `;
+          })
+          .join('');
+
+        tasksGridEl.querySelectorAll('.task-card').forEach((card) => {
+          const toggle = () => {
+            const id = parseInt(card.dataset.id, 10);
+            if (selectedTaskIds.has(id)) selectedTaskIds.delete(id);
+            else selectedTaskIds.add(id);
+            renderTasksGrid();
+            renderDraftList();
+          };
+          card.addEventListener('click', toggle);
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              toggle();
+            }
+          });
+        });
+      }
+
+      function renderDraftList() {
+        if (selectedTaskIds.size === 0) {
+          draftListEl.innerHTML = '<p style="font-size: 0.85rem; color: var(--text-secondary); padding: 16px 0;">尚未挑選任務卡片。</p>';
+          return;
+        }
+        const chosen = tasksData.filter((t) => selectedTaskIds.has(t.id));
+        draftListEl.innerHTML = chosen
+          .map(
+            (t) => `
+            <div class="draft-item">
+              <span>【${t.cat}】${t.title}</span>
+              <button type="button" data-remove="${t.id}" aria-label="移除 ${t.title}" style="background:none;border:none;font-weight:800;cursor:pointer;color:#333333;">✕</button>
+            </div>
+          `
+          )
+          .join('');
+
+        draftListEl.querySelectorAll('[data-remove]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            selectedTaskIds.delete(parseInt(btn.dataset.remove, 10));
+            renderTasksGrid();
+            renderDraftList();
+          });
+        });
+      }
+
+      document.querySelectorAll('.filter-pill').forEach((pill) => {
+        pill.addEventListener('click', () => {
+          document.querySelectorAll('.filter-pill').forEach((p) => p.classList.remove('is-active'));
+          pill.classList.add('is-active');
+          activeTaskCat = pill.dataset.cat;
+          renderTasksGrid();
+        });
+      });
+
+      document.getElementById('copy-draft-btn').addEventListener('click', () => {
+        if (selectedTaskIds.size === 0) {
+          showToast('請先點擊左側任務卡片加入清單');
+          return;
+        }
+        const lines = tasksData
+          .filter((t) => selectedTaskIds.has(t.id))
+          .map((t, i) => `${i + 1}. 【${t.cat}】${t.title}：${t.desc}`)
+          .join('\n');
+        copyText(`【2027 NXT Fresh 海外班｜溫叨社群回饋任務靈感】\n${lines}`, `已複製 ${selectedTaskIds.size} 項回饋任務靈感`);
+      });
+
+      renderTasksGrid();
+
+      // 8. Section 4: 9-Day Kuala Lumpur Itinerary Explorer
+      const klDays = [
+        { day: 'Day 1', date: '7/17 (六)', cohort: '台灣學員專屬暖身', title: '搭機前往馬來西亞（吉隆坡）並入住旅館', daytime: '搭機前往馬來西亞（吉隆坡）並入住旅館', evening: '自由行程' },
+        { day: 'Day 2', date: '7/18 (日)', cohort: '晚間起四國學員會師', title: '馬來西亞文化體驗 × 實戰工作坊 0', daytime: '馬來西亞文化體驗行程（僅台灣學員參與）', evening: '實戰工作坊 0｜學員報到與團隊認識（港、星、馬學員正式加入）' },
+        { day: 'Day 3', date: '7/19 (一)', cohort: '四國跨文化團隊', title: '實戰工作坊 1｜團隊建立與合作訓練', daytime: '實戰工作坊 1｜團隊建立與合作訓練', evening: '自由行程' },
+        { day: 'Day 4', date: '7/20 (二)', cohort: '四國跨文化團隊', title: '實戰工作坊 2｜企業參訪與問題拆解', daytime: '實戰工作坊 2｜企業參訪與問題拆解', evening: '團隊小組任務討論' },
+        { day: 'Day 5', date: '7/21 (三)', cohort: '四國跨文化團隊', title: '實戰工作坊 3｜需求確認與方案發想', daytime: '實戰工作坊 3｜需求確認與方案發想', evening: '團隊小組任務討論' },
+        { day: 'Day 6', date: '7/22 (四)', cohort: '四國跨文化團隊', title: '實戰工作坊 4｜方案微調與企業回饋', daytime: '實戰工作坊 4｜方案微調與企業回饋', evening: '團隊小組任務討論' },
+        { day: 'Day 7', date: '7/23 (五)', cohort: '四國跨文化團隊', title: '實戰工作坊 5｜最終提案製作與彩排', daytime: '實戰工作坊 5｜最終提案製作與彩排', evening: '最終提案準備與彩排' },
+        { day: 'Day 8', date: '7/24 (六)', cohort: '四國跨文化團隊', title: '實戰工作坊 6｜提案發表與職涯活動', daytime: '實戰工作坊 6｜提案發表與職涯活動', evening: '結訓交流活動' },
+        { day: 'Day 9', date: '7/25 (日)', cohort: '賦歸返台', title: '旅館退房並搭機返回台灣', daytime: '旅館退房並搭機返回台灣', evening: '平安返抵台灣' }
+      ];
+
+      let activeDayIndex = 0;
+      let showingAllDays = false;
+      const pillsGrid = document.getElementById('day-pills-grid');
+      const detailCard = document.getElementById('day-detail-card');
+      const allDaysSummary = document.getElementById('all-days-summary');
+      const singleDayExplorer = document.getElementById('single-day-explorer');
+      const toggleAllDaysBtn = document.getElementById('toggle-all-days-btn');
+
+      function renderDayExplorer() {
+        pillsGrid.innerHTML = klDays
+          .map(
+            (d, idx) => `
+            <button type="button" class="day-pill ${idx === activeDayIndex ? 'is-active' : ''}" data-day="${idx}">
+              ${d.day}
+            </button>
+          `
+          )
+          .join('');
+
+        pillsGrid.querySelectorAll('.day-pill').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeDayIndex = parseInt(btn.dataset.day, 10);
+            renderDayExplorer();
+          });
+        });
+
+        const cur = klDays[activeDayIndex];
+        detailCard.innerHTML = `
+          <div class="day-cohort-badge">${cur.day}・${cur.date}｜${cur.cohort}</div>
+          <h3 class="card-h3">${cur.title}</h3>
+          <div class="day-slot">
+            <div class="day-slot-label">上午 / 下午行程</div>
+            <div class="day-slot-text">${cur.daytime}</div>
+          </div>
+          <div class="day-slot">
+            <div class="day-slot-label">晚上行程</div>
+            <div class="day-slot-text">${cur.evening}</div>
+          </div>
+        `;
+      }
+
+      allDaysSummary.innerHTML = klDays
+        .map(
+          (d) => `
+          <div class="summary-row-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+              <strong>${d.day}（${d.date}）</strong>
+              <span style="font-size:0.75rem;background:#F6AB00;color:#333333;padding:2px 8px;font-weight:700;">${d.cohort}</span>
+            </div>
+            <div>白天：${d.daytime}</div>
+            <div style="color:#595959;">晚上：${d.evening}</div>
+          </div>
+        `
+        )
+        .join('');
+
+      toggleAllDaysBtn.addEventListener('click', () => {
+        showingAllDays = !showingAllDays;
+        if (showingAllDays) {
+          singleDayExplorer.style.display = 'none';
+          allDaysSummary.classList.add('is-visible');
+          toggleAllDaysBtn.textContent = '返回單日切換檢視';
+        } else {
+          singleDayExplorer.style.display = 'block';
+          allDaysSummary.classList.remove('is-visible');
+          toggleAllDaysBtn.textContent = '檢視完整 9 日總表';
+        }
+      });
+
+      renderDayExplorer();
+
+      // 9. Section 5: Two-Column FAQ Accordion
+      document.querySelectorAll('.faq-trigger').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const item = trigger.parentElement;
+          const isOpen = item.classList.toggle('is-open');
+          trigger.setAttribute('aria-expanded', String(isOpen));
+          const icon = trigger.querySelector('.faq-icon');
+          if (icon) icon.textContent = isOpen ? '−' : '+';
+        });
+      });
+
+      // Set initial open icon state
+      document.querySelectorAll('.faq-item.is-open .faq-icon').forEach((icon) => {
+        icon.textContent = '−';
+      });
+    })();
+  </script>
+</body>
+</html>
