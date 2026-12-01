@@ -317,8 +317,15 @@
           </svg>
 
           <!-- 1:1 Circle Cutout Image -->
-          <div class="hero-circle-wrapper">
-            <img src="assets/hero-team.webp" alt="2027 NXT Fresh 海外班跨文化商業團隊協作" class="w-full h-full object-cover" />
+          <div class="relative">
+            <div class="hero-circle-wrapper">
+              <img src="assets/hero-team.jpg" onerror="this.onerror=null;this.src='hero-team.jpg';" alt="2027 NXT Fresh 海外班跨文化商業團隊協作" class="w-full h-full object-cover" />
+            </div>
+            <!-- Location & Date Badge matching reference design -->
+            <div class="absolute -bottom-3 -left-3 md:bottom-4 md:-left-6 z-20 bg-charcoal text-white px-5 py-3.5 border-l-4 border-accent">
+              <div class="text-xs font-extrabold tracking-widest text-accent uppercase">KUALA LUMPUR, MALAYSIA</div>
+              <div class="text-sm md:text-base font-extrabold text-white mt-0.5">2027/7/17 (六) – 7/25 (二)</div>
+            </div>
           </div>
         </div>
       </div>
