@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
   
-  <!-- Tailwind CSS CDN for utility classes -->
+  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -101,7 +101,7 @@
       }
     }
 
-    /* CTA Micro-interactions (Sharp 4px radius, #F6AB00 bg + #333333 bold text) */
+    /* CTA Micro-interactions */
     .btn-primary {
       background-color: #F6AB00;
       color: #333333;
@@ -175,6 +175,14 @@
       }
     }
 
+    /* Gallery Photo Hover Zoom */
+    .photo-frame img {
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .photo-frame:hover img {
+      transform: scale(1.04);
+    }
+
     /* Reveal Animation */
     .reveal {
       opacity: 0;
@@ -215,7 +223,7 @@
       .parallax-ring {
         transform: none !important;
       }
-      .btn-primary:hover, .btn-secondary:hover {
+      .btn-primary:hover, .btn-secondary:hover, .photo-frame:hover img {
         transform: none;
       }
     }
@@ -235,8 +243,9 @@
       </a>
 
       <!-- Desktop Navigation -->
-      <nav class="hidden md:flex items-center gap-8 text-sm font-bold text-charcoal">
+      <nav class="hidden md:flex items-center gap-7 text-sm font-bold text-charcoal">
         <a href="#features" class="hover:text-accentHover transition-colors">培育亮點</a>
+        <a href="#highlights" class="hover:text-accentHover transition-colors">歷屆現場實況</a>
         <a href="#journey" class="hover:text-accentHover transition-colors">培育旅程與行程</a>
         <a href="#selection" class="hover:text-accentHover transition-colors">徵選全攻略</a>
         <a href="#faq" class="hover:text-accentHover transition-colors">補助與義務</a>
@@ -258,6 +267,7 @@
     <!-- Mobile Drawer Menu -->
     <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-charcoal px-6 py-5 space-y-4">
       <a href="#features" class="block font-bold text-charcoal py-1 mobile-nav-link">培育亮點</a>
+      <a href="#highlights" class="block font-bold text-charcoal py-1 mobile-nav-link">歷屆現場實況</a>
       <a href="#journey" class="block font-bold text-charcoal py-1 mobile-nav-link">培育旅程與行程</a>
       <a href="#selection" class="block font-bold text-charcoal py-1 mobile-nav-link">徵選全攻略</a>
       <a href="#faq" class="block font-bold text-charcoal py-1 mobile-nav-link">補助與義務</a>
@@ -316,12 +326,12 @@
             <circle cx="260" cy="260" r="258" stroke="#333333" stroke-width="1.5" />
           </svg>
 
-          <!-- 1:1 Circle Cutout Image -->
+          <!-- 1:1 Circle Cutout Image with Real Overseas Workshop Photo -->
           <div class="relative">
             <div class="hero-circle-wrapper">
-              <img src="assets/hero-team.jpg" onerror="this.onerror=null;this.src='hero-team.jpg';" alt="2027 NXT Fresh 海外班跨文化商業團隊協作" class="w-full h-full object-cover" />
+              <img src="assets/hero-team.jpg" alt="NXT Fresh 馬來西亞海外班四國青年工作坊實況" class="w-full h-full object-cover" />
             </div>
-            <!-- Location & Date Badge matching reference design -->
+            <!-- Location & Date Badge -->
             <div class="absolute -bottom-3 -left-3 md:bottom-4 md:-left-6 z-20 bg-charcoal text-white px-5 py-3.5 border-l-4 border-accent">
               <div class="text-xs font-extrabold tracking-widest text-accent uppercase">KUALA LUMPUR, MALAYSIA</div>
               <div class="text-sm md:text-base font-extrabold text-white mt-0.5">2027/7/17 (六) – 7/25 (二)</div>
@@ -371,7 +381,7 @@
     </div>
   </section>
 
-  <!-- 3. CORE FEATURES GRID -->
+  <!-- 3. CORE FEATURES GRID (Enriched with Real Photos) -->
   <section id="features" class="section-spacing bg-white border-b border-borderSubtle">
     <div class="max-w-[1280px] mx-auto px-6">
       <div class="max-w-2xl mb-14 reveal">
@@ -384,55 +394,200 @@
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
         <!-- Card 1 -->
-        <div class="swiss-card p-8 reveal">
-          <div class="w-12 h-12 bg-accent border border-charcoal flex items-center justify-center mb-6">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="1.5">
-              <circle cx="12" cy="12" r="10"></circle>
-              <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
-            </svg>
+        <div class="swiss-card flex flex-col reveal">
+          <div class="photo-frame h-52 overflow-hidden border-b border-borderSubtle relative">
+            <img src="assets/workshop-01.jpg" alt="業師引導與真實商業議題解題工作坊" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 bg-accent text-charcoal text-xs font-extrabold border border-charcoal">01 / 實務解題</span>
           </div>
-          <div class="caption-tag text-neutralGray mb-2">01 / CAREER ANCHOR</div>
-          <h3 class="card-h3 text-charcoal mb-3">深化實務能力，定錨職涯發展</h3>
-          <p class="text-neutralGray text-base">
-            結合線上線下系統培訓與企業真實議題提案任務，在模擬職場高壓情境中驗證專業能力，找出最適合自己的職涯角色。
-          </p>
+          <div class="p-8 flex-1">
+            <div class="caption-tag text-neutralGray mb-2">CAREER ANCHOR</div>
+            <h3 class="card-h3 text-charcoal mb-3">深化實務能力，定錨職涯發展</h3>
+            <p class="text-neutralGray text-base">
+              結合線上線下系統培訓與企業真實議題提案任務，在業師方法引導與模擬職場高壓情境中驗證專業能力，找出最適合自己的職涯角色。
+            </p>
+          </div>
         </div>
 
         <!-- Card 2 -->
-        <div class="swiss-card p-8 reveal">
-          <div class="w-12 h-12 bg-accent border border-charcoal flex items-center justify-center mb-6">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="1.5">
-              <circle cx="12" cy="12" r="10"></circle>
-              <line x1="2" y1="12" x2="22" y2="12"></line>
-              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-            </svg>
+        <div class="swiss-card flex flex-col reveal">
+          <div class="photo-frame h-52 overflow-hidden border-b border-borderSubtle relative">
+            <img src="assets/teamwork-01.jpg" alt="台港星馬四國青年跨文化團隊協作" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 bg-accent text-charcoal text-xs font-extrabold border border-charcoal">02 / 跨文化領導</span>
           </div>
-          <div class="caption-tag text-neutralGray mb-2">02 / GLOBAL LEADERSHIP</div>
-          <h3 class="card-h3 text-charcoal mb-3">拓展全球視野，培育跨文化領導力</h3>
-          <p class="text-neutralGray text-base">
-            赴馬來西亞吉隆坡進行文化體驗與企業參訪，擔任小組長帶領台、港、星、馬多元背景夥伴完成任務，累積跨國協作實績。
-          </p>
+          <div class="p-8 flex-1">
+            <div class="caption-tag text-neutralGray mb-2">GLOBAL LEADERSHIP</div>
+            <h3 class="card-h3 text-charcoal mb-3">拓展全球視野，培育跨文化領導力</h3>
+            <p class="text-neutralGray text-base">
+              赴馬來西亞吉隆坡進行文化體驗與企業參訪，擔任小組長帶領台、港、星、馬多元背景夥伴完成任務，累積全英文跨國協作實績。
+            </p>
+          </div>
         </div>
 
         <!-- Card 3 -->
-        <div class="swiss-card p-8 reveal">
-          <div class="w-12 h-12 bg-accent border border-charcoal flex items-center justify-center mb-6">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="1.5">
-              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-              <circle cx="9" cy="7" r="4"></circle>
-              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-            </svg>
+        <div class="swiss-card flex flex-col reveal">
+          <div class="photo-frame h-52 overflow-hidden border-b border-borderSubtle relative">
+            <img src="assets/workshop-03.jpg" alt="溫世仁文教基金會跨屆校友社群連結" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 bg-accent text-charcoal text-xs font-extrabold border border-charcoal">03 / 公益回饋</span>
           </div>
-          <div class="caption-tag text-neutralGray mb-2">03 / SOCIAL IMPACT</div>
-          <h3 class="card-h3 text-charcoal mb-3">實踐公益回饋，延續社會影響力</h3>
-          <p class="text-neutralGray text-base">
-            秉持取之於社會、用之於社會精神，完訓返台後承諾回饋基金會 40 小時公益服務時數，將海外收穫轉化為溫叨社群養分。
-          </p>
+          <div class="p-8 flex-1">
+            <div class="caption-tag text-neutralGray mb-2">SOCIAL IMPACT</div>
+            <h3 class="card-h3 text-charcoal mb-3">實踐公益回饋，延續社會影響力</h3>
+            <p class="text-neutralGray text-base">
+              秉持取之於社會、用之於社會精神，完訓返台後承諾回饋基金會 40 小時公益服務時數，將海外收穫轉化為溫叨社群養分。
+            </p>
+          </div>
         </div>
       </div>
     </div>
   </section>
+
+  <!-- NEW SECTION: FIELD HIGHLIGHTS INTERACTIVE PHOTO GALLERY -->
+  <section id="highlights" class="section-spacing bg-surface border-b border-borderSubtle">
+    <div class="max-w-[1280px] mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6 reveal">
+        <div>
+          <div class="caption-tag text-charcoal mb-3 flex items-center gap-2">
+            <span class="w-3 h-3 bg-accent inline-block"></span>
+            MALAYSIA FIELD EXPERIENCE
+          </div>
+          <h2 class="section-h2 text-charcoal">吉隆坡海外班四大實戰場景搶先看</h2>
+        </div>
+
+        <!-- Interactive Category Filter Buttons -->
+        <div id="gallery-filters" class="flex flex-wrap gap-2">
+          <button class="gallery-filter px-4 py-2 text-xs md:text-sm font-bold bg-charcoal text-white border border-charcoal" data-filter="all">全部場景 (7)</button>
+          <button class="gallery-filter px-4 py-2 text-xs md:text-sm font-bold bg-white text-charcoal border border-charcoal hover:bg-accent" data-filter="workshop">實戰工作坊</button>
+          <button class="gallery-filter px-4 py-2 text-xs md:text-sm font-bold bg-white text-charcoal border border-charcoal hover:bg-accent" data-filter="teamwork">團隊建立協作</button>
+          <button class="gallery-filter px-4 py-2 text-xs md:text-sm font-bold bg-white text-charcoal border border-charcoal hover:bg-accent" data-filter="enterprise">當地企業參訪</button>
+          <button class="gallery-filter px-4 py-2 text-xs md:text-sm font-bold bg-white text-charcoal border border-charcoal hover:bg-accent" data-filter="culture">大馬文化體驗</button>
+        </div>
+      </div>
+
+      <!-- Swiss Asymmetric Photo Grid -->
+      <div id="gallery-grid" class="grid grid-cols-1 md:grid-cols-12 gap-6 reveal">
+        <!-- Item 1: Workshop 01 (6 cols) -->
+        <div class="gallery-item md:col-span-6 bg-white border border-charcoal flex flex-col cursor-pointer group" data-cat="workshop" data-title="導師引導與結構化思維訓練" data-desc="馬來西亞業師透過互動教具與真實商業框架，引導跨國學員拆解問題核心、激發創新解方。" data-img="assets/workshop-01.jpg">
+          <div class="photo-frame h-64 md:h-72 overflow-hidden relative">
+            <img src="assets/workshop-01.jpg" alt="實戰工作坊業師引導與魔術方塊互動" class="w-full h-full object-cover" />
+            <span class="absolute bottom-3 left-3 px-3 py-1 bg-charcoal text-accent text-xs font-extrabold">實戰工作坊｜方法論引導</span>
+          </div>
+          <div class="p-5 flex items-center justify-between">
+            <div>
+              <h3 class="font-bold text-charcoal text-base">導師引導與結構化思維訓練</h3>
+              <p class="text-xs text-neutralGray mt-0.5">點擊檢視大圖與現場紀實</p>
+            </div>
+            <span class="w-8 h-8 border border-charcoal flex items-center justify-center font-bold group-hover:bg-accent">+</span>
+          </div>
+        </div>
+
+        <!-- Item 2: Workshop 02 (6 cols) -->
+        <div class="gallery-item md:col-span-6 bg-white border border-charcoal flex flex-col cursor-pointer group" data-cat="workshop" data-title="4C 職場核心力與圓桌深度對談" data-desc="結合 FIT、HUG 與 4C 培育模組，學員與業界講師圍坐對談，深入剖析東南亞職場趨勢與跨文化溝通心法。" data-img="assets/workshop-02.jpg">
+          <div class="photo-frame h-64 md:h-72 overflow-hidden relative">
+            <img src="assets/workshop-02.jpg" alt="4C 職場核心力與圓桌深度對談" class="w-full h-full object-cover" />
+            <span class="absolute bottom-3 left-3 px-3 py-1 bg-charcoal text-accent text-xs font-extrabold">實戰工作坊｜4C 與職場洞察</span>
+          </div>
+          <div class="p-5 flex items-center justify-between">
+            <div>
+              <h3 class="font-bold text-charcoal text-base">4C 職場核心力與圓桌深度對談</h3>
+              <p class="text-xs text-neutralGray mt-0.5">點擊檢視大圖與現場紀實</p>
+            </div>
+            <span class="w-8 h-8 border border-charcoal flex items-center justify-center font-bold group-hover:bg-accent">+</span>
+          </div>
+        </div>
+
+        <!-- Item 3: Teamwork 01 (4 cols) -->
+        <div class="gallery-item md:col-span-4 bg-white border border-charcoal flex flex-col cursor-pointer group" data-cat="teamwork" data-title="團隊建立與合作訓練（Team Building）" data-desc="在限時與資源限制下進行結構搭建挑戰，快速打破國界與語言隔閡，建立小組默契與分工節奏。" data-img="assets/teamwork-01.jpg">
+          <div class="photo-frame h-60 overflow-hidden relative">
+            <img src="assets/teamwork-01.jpg" alt="團隊建立與合作訓練" class="w-full h-full object-cover" />
+            <span class="absolute bottom-3 left-3 px-3 py-1 bg-accent text-charcoal border border-charcoal text-xs font-extrabold">團隊合作課程</span>
+          </div>
+          <div class="p-5 flex items-center justify-between">
+            <div>
+              <h3 class="font-bold text-charcoal text-base">團隊建立與合作訓練</h3>
+              <p class="text-xs text-neutralGray mt-0.5">Day 3｜跨國破冰與協作實戰</p>
+            </div>
+            <span class="w-8 h-8 border border-charcoal flex items-center justify-center font-bold group-hover:bg-accent">+</span>
+          </div>
+        </div>
+
+        <!-- Item 4: Enterprise 01 (4 cols) -->
+        <div class="gallery-item md:col-span-4 bg-white border border-charcoal flex flex-col cursor-pointer group" data-cat="enterprise" data-title="馬來西亞指標企業實地參訪（Pos Malaysia）" data-desc="走進馬來西亞代表性企業與歷史郵政機構，第一手觀察當地商業營運模式、服務轉型與市場痛點。" data-img="assets/enterprise-01.jpg">
+          <div class="photo-frame h-60 overflow-hidden relative">
+            <img src="assets/enterprise-01.jpg" alt="馬來西亞企業參訪 Pos Malaysia" class="w-full h-full object-cover" />
+            <span class="absolute bottom-3 left-3 px-3 py-1 bg-accent text-charcoal border border-charcoal text-xs font-extrabold">企業參訪行程</span>
+          </div>
+          <div class="p-5 flex items-center justify-between">
+            <div>
+              <h3 class="font-bold text-charcoal text-base">馬來西亞指標企業實地參訪</h3>
+              <p class="text-xs text-neutralGray mt-0.5">Day 4｜問題拆解與商業觀察</p>
+            </div>
+            <span class="w-8 h-8 border border-charcoal flex items-center justify-center font-bold group-hover:bg-accent">+</span>
+          </div>
+        </div>
+
+        <!-- Item 5: Workshop 03 (4 cols) -->
+        <div class="gallery-item md:col-span-4 bg-white border border-charcoal flex flex-col cursor-pointer group" data-cat="workshop" data-title="四國青年會師與 Day 2 工作坊" data-desc="台灣學員與馬來西亞、香港、新加坡夥伴正式會師，展開為期一週的全英文商業提案共創之旅。" data-img="assets/workshop-03.jpg">
+          <div class="photo-frame h-60 overflow-hidden relative">
+            <img src="assets/workshop-03.jpg" alt="Day 2 工作坊四國學員合影" class="w-full h-full object-cover" />
+            <span class="absolute bottom-3 left-3 px-3 py-1 bg-accent text-charcoal border border-charcoal text-xs font-extrabold">四國青年會師</span>
+          </div>
+          <div class="p-5 flex items-center justify-between">
+            <div>
+              <h3 class="font-bold text-charcoal text-base">四國青年會師與小組授旗</h3>
+              <p class="text-xs text-neutralGray mt-0.5">Day 2 晚間｜學員報到與認識</p>
+            </div>
+            <span class="w-8 h-8 border border-charcoal flex items-center justify-center font-bold group-hover:bg-accent">+</span>
+          </div>
+        </div>
+
+        <!-- Item 6: Culture 01 (6 cols) -->
+        <div class="gallery-item md:col-span-6 bg-white border border-charcoal flex flex-col cursor-pointer group" data-cat="culture" data-title="吉隆坡文化地標巡禮：皇家雪蘭莪（Royal Selangor）" data-desc="Day 2 台灣學員專屬文化體驗行程，參訪世界最大錫鑞啤酒杯金氏世界紀錄地標，認識馬來西亞百年工藝與多元文化底蘊。" data-img="assets/culture-01.jpg">
+          <div class="photo-frame h-64 md:h-72 overflow-hidden relative">
+            <img src="assets/culture-01.jpg" alt="吉隆坡皇家雪蘭莪文化體驗" class="w-full h-full object-cover object-center" />
+            <span class="absolute bottom-3 left-3 px-3 py-1 bg-charcoal text-accent text-xs font-extrabold">文化體驗｜Royal Selangor</span>
+          </div>
+          <div class="p-5 flex items-center justify-between">
+            <div>
+              <h3 class="font-bold text-charcoal text-base">吉隆坡文化體驗：皇家雪蘭莪錫鑞工藝館</h3>
+              <p class="text-xs text-neutralGray mt-0.5">Day 2 台灣學員專屬文化暖身</p>
+            </div>
+            <span class="w-8 h-8 border border-charcoal flex items-center justify-center font-bold group-hover:bg-accent">+</span>
+          </div>
+        </div>
+
+        <!-- Item 7: Culture 02 (6 cols) -->
+        <div class="gallery-item md:col-span-6 bg-white border border-charcoal flex flex-col cursor-pointer group" data-cat="culture" data-title="吉隆坡城市意象與雙子星塔工藝裝置" data-desc="透過工藝美學與城市導覽，快速融入吉隆坡在地生活脈絡，為接下來的跨文化提案累積在地視角。" data-img="assets/culture-02.jpg">
+          <div class="photo-frame h-64 md:h-72 overflow-hidden relative">
+            <img src="assets/culture-02.jpg" alt="吉隆坡雙子星塔工藝模型前合影" class="w-full h-full object-cover object-center" />
+            <span class="absolute bottom-3 left-3 px-3 py-1 bg-charcoal text-accent text-xs font-extrabold">文化體驗｜吉隆坡城市探索</span>
+          </div>
+          <div class="p-5 flex items-center justify-between">
+            <div>
+              <h3 class="font-bold text-charcoal text-base">吉隆坡城市意象與雙子星塔工藝裝置</h3>
+              <p class="text-xs text-neutralGray mt-0.5">Day 2 台灣學員專屬文化暖身</p>
+            </div>
+            <span class="w-8 h-8 border border-charcoal flex items-center justify-center font-bold group-hover:bg-accent">+</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Lightbox Modal -->
+  <div id="photo-modal" class="fixed inset-0 z-50 hidden bg-charcoal/85 flex items-center justify-center p-4 md:p-8" role="dialog" aria-modal="true">
+    <div class="bg-white border-2 border-charcoal max-w-3xl w-full overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 bg-accent border-b border-charcoal">
+        <span id="modal-title" class="font-extrabold text-charcoal text-base md:text-lg">現場紀實</span>
+        <button id="modal-close" class="w-8 h-8 bg-charcoal text-white font-bold flex items-center justify-center hover:opacity-80" aria-label="關閉預覽">✕</button>
+      </div>
+      <div class="bg-charcoal flex justify-center items-center max-h-[65vh] overflow-hidden">
+        <img id="modal-img" src="" alt="" class="max-h-[65vh] w-auto object-contain" />
+      </div>
+      <div class="p-6 bg-white">
+        <p id="modal-desc" class="text-sm md:text-base text-charcoal"></p>
+      </div>
+    </div>
+  </div>
 
   <!-- 4. VISUAL SHOWCASE: 50/50 DUAL-COLOR SPLIT (3-Stage Training & 9-Day KL Itinerary) -->
   <section id="journey" class="border-b border-borderSubtle">
@@ -490,7 +645,7 @@
           </div>
           <h2 class="section-h2 text-charcoal mb-4">吉隆坡 9 天 8 夜實戰地圖</h2>
           <p class="text-charcoal font-medium mb-6">
-            點擊下方天數切換每日任務（Day 1 至 Day 2 下午為台灣學員專屬行程；Day 2 晚間起四國學員正式會師）。
+            點擊下方天數切換每日任務與現場照片（Day 1 至 Day 2 下午為台灣學員專屬行程；Day 2 晚間起四國學員正式會師）。
           </p>
 
           <!-- Day Selector Pills -->
@@ -498,36 +653,43 @@
             <!-- Buttons injected by JS -->
           </div>
 
-          <!-- Active Day Detail Card -->
-          <div id="day-detail-card" class="bg-white border-2 border-charcoal p-6 md:p-8">
-            <div class="flex items-center justify-between border-b border-borderSubtle pb-4 mb-4">
-              <div>
-                <span id="day-badge" class="caption-tag text-charcoal bg-accent px-2.5 py-1">DAY 1</span>
-                <h3 id="day-title" class="card-h3 text-charcoal mt-2">啟程吉隆坡與團隊報到</h3>
-              </div>
-              <span id="day-cohort" class="text-xs font-bold border border-charcoal px-2.5 py-1 text-charcoal">台灣學員專屬</span>
+          <!-- Active Day Detail Card with Photo Preview -->
+          <div id="day-detail-card" class="bg-white border-2 border-charcoal overflow-hidden">
+            <div id="day-photo-banner" class="h-44 overflow-hidden border-b-2 border-charcoal relative">
+              <img id="day-photo" src="assets/culture-01.jpg" alt="當日行程實況" class="w-full h-full object-cover" />
+              <span id="day-photo-caption" class="absolute bottom-2 right-2 px-2.5 py-1 bg-charcoal text-white text-xs font-bold">吉隆坡實戰紀實</span>
             </div>
 
-            <div class="space-y-4 text-sm md:text-base">
-              <div class="flex items-start gap-3">
-                <span class="font-extrabold text-charcoal w-14 shrink-0">上午</span>
-                <span id="day-morning" class="text-neutralGray">搭機前往馬來西亞（吉隆坡）並入住旅館</span>
+            <div class="p-6 md:p-8">
+              <div class="flex items-center justify-between border-b border-borderSubtle pb-4 mb-4">
+                <div>
+                  <span id="day-badge" class="caption-tag text-charcoal bg-accent px-2.5 py-1">DAY 1</span>
+                  <h3 id="day-title" class="card-h3 text-charcoal mt-2">啟程吉隆坡與入住</h3>
+                </div>
+                <span id="day-cohort" class="text-xs font-bold border border-charcoal px-2.5 py-1 text-charcoal">台灣學員專屬</span>
               </div>
-              <div class="flex items-start gap-3">
-                <span class="font-extrabold text-charcoal w-14 shrink-0">下午</span>
-                <span id="day-afternoon" class="text-neutralGray">搭機前往馬來西亞（吉隆坡）並入住旅館</span>
-              </div>
-              <div class="flex items-start gap-3">
-                <span class="font-extrabold text-charcoal w-14 shrink-0">晚上</span>
-                <span id="day-evening" class="text-charcoal font-bold">自由行程</span>
-              </div>
-            </div>
 
-            <div class="mt-6 pt-4 border-t border-borderSubtle flex items-center justify-between text-xs text-neutralGray">
-              <span>* 實際行程將以行前會議通知為準</span>
-              <div class="flex gap-2">
-                <button id="prev-day-btn" class="px-3 py-1 border border-charcoal text-charcoal font-bold hover:bg-surface">上一天</button>
-                <button id="next-day-btn" class="px-3 py-1 bg-charcoal text-white font-bold hover:opacity-90">下一天</button>
+              <div class="space-y-3 text-sm md:text-base">
+                <div class="flex items-start gap-3">
+                  <span class="font-extrabold text-charcoal w-14 shrink-0">上午</span>
+                  <span id="day-morning" class="text-neutralGray">搭機前往馬來西亞（吉隆坡）並入住旅館</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="font-extrabold text-charcoal w-14 shrink-0">下午</span>
+                  <span id="day-afternoon" class="text-neutralGray">搭機前往馬來西亞（吉隆坡）並入住旅館</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="font-extrabold text-charcoal w-14 shrink-0">晚上</span>
+                  <span id="day-evening" class="text-charcoal font-bold">自由行程</span>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-borderSubtle flex items-center justify-between text-xs text-neutralGray">
+                <span>* 實際行程將以行前會議通知為準</span>
+                <div class="flex gap-2">
+                  <button id="prev-day-btn" class="px-3 py-1 border border-charcoal text-charcoal font-bold hover:bg-surface">上一天</button>
+                  <button id="next-day-btn" class="px-3 py-1 bg-charcoal text-white font-bold hover:opacity-90">下一天</button>
+                </div>
               </div>
             </div>
           </div>
@@ -536,7 +698,7 @@
     </div>
   </section>
 
-  <!-- INTERACTIVE SELECTION TOOLKIT (Qualification Checklist, Timeline, Filename Generator, Feedback Tasks) -->
+  <!-- INTERACTIVE SELECTION TOOLKIT -->
   <section id="selection" class="section-spacing bg-surface border-b border-borderSubtle">
     <div class="max-w-[1280px] mx-auto px-6">
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 reveal">
@@ -949,9 +1111,9 @@
           <div class="font-bold text-white mb-2">快速導覽</div>
           <ul class="space-y-1.5 text-white/70">
             <li><a href="#features" class="hover:text-accent">三大培育亮點</a></li>
+            <li><a href="#highlights" class="hover:text-accent">歷屆現場實況</a></li>
             <li><a href="#journey" class="hover:text-accent">吉隆坡 9 天 8 夜行程</a></li>
             <li><a href="#selection" class="hover:text-accent">徵選工具箱</a></li>
-            <li><a href="#faq" class="hover:text-accent">補助與錄取義務</a></li>
           </ul>
         </div>
 
@@ -1037,17 +1199,58 @@
     const metricsBar = document.getElementById('metrics-bar');
     if (metricsBar) observer.observe(metricsBar);
 
-    // 4. 9-Day Kuala Lumpur Itinerary Explorer
+    // 4. Field Highlights Gallery Filter & Lightbox
+    document.querySelectorAll('.gallery-filter').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.gallery-filter').forEach(b => {
+          b.className = 'gallery-filter px-4 py-2 text-xs md:text-sm font-bold bg-white text-charcoal border border-charcoal hover:bg-accent';
+        });
+        btn.className = 'gallery-filter px-4 py-2 text-xs md:text-sm font-bold bg-charcoal text-white border border-charcoal';
+
+        const filter = btn.getAttribute('data-filter');
+        document.querySelectorAll('.gallery-item').forEach(item => {
+          if (filter === 'all' || item.getAttribute('data-cat') === filter) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    const photoModal = document.getElementById('photo-modal');
+    const modalImg = document.getElementById('modal-img');
+    const modalTitle = document.getElementById('modal-title');
+    const modalDesc = document.getElementById('modal-desc');
+
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      item.addEventListener('click', () => {
+        modalImg.src = item.getAttribute('data-img');
+        modalImg.alt = item.getAttribute('data-title');
+        modalTitle.textContent = item.getAttribute('data-title');
+        modalDesc.textContent = item.getAttribute('data-desc');
+        photoModal.classList.remove('hidden');
+      });
+    });
+
+    document.getElementById('modal-close').addEventListener('click', () => {
+      photoModal.classList.add('hidden');
+    });
+    photoModal.addEventListener('click', (e) => {
+      if (e.target === photoModal) photoModal.classList.add('hidden');
+    });
+
+    // 5. 9-Day Kuala Lumpur Itinerary Explorer (with Real Field Photos)
     const itineraryData = [
-      { day: 1, title: '啟程吉隆坡與入住', cohort: '台灣學員專屬', morning: '搭機前往馬來西亞（吉隆坡）並入住旅館', afternoon: '搭機前往馬來西亞（吉隆坡）並入住旅館', evening: '自由行程' },
-      { day: 2, title: '文化體驗與四國會師', cohort: '晚間起海外學員加入', morning: '馬來西亞文化體驗行程', afternoon: '馬來西亞文化體驗行程', evening: '實戰工作坊 0｜學員報到與團隊認識' },
-      { day: 3, title: '團隊建立與合作訓練', cohort: '全體跨國學員', morning: '實戰工作坊 1｜團隊建立與合作訓練', afternoon: '實戰工作坊 1｜團隊建立與合作訓練', evening: '自由行程' },
-      { day: 4, title: '企業參訪與問題拆解', cohort: '全體跨國學員', morning: '實戰工作坊 2｜企業參訪與問題拆解', afternoon: '實戰工作坊 2｜企業參訪與問題拆解', evening: '小組議題討論與整理' },
-      { day: 5, title: '需求確認與方案發想', cohort: '全體跨國學員', morning: '實戰工作坊 3｜需求確認與方案發想', afternoon: '實戰工作坊 3｜需求確認與方案發想', evening: '顧問諮詢與原型發想' },
-      { day: 6, title: '方案微調與企業回饋', cohort: '全體跨國學員', morning: '實戰工作坊 4｜方案微調與企業回饋', afternoon: '實戰工作坊 4｜方案微調與企業回饋', evening: '依據企業代表建議迭代修正' },
-      { day: 7, title: '最終提案製作與彩排', cohort: '全體跨國學員', morning: '實戰工作坊 5｜最終提案製作與彩排', afternoon: '實戰工作坊 5｜最終提案製作與彩排', evening: '全英文簡報演練與彩排' },
-      { day: 8, title: '提案發表與職涯活動', cohort: '全體跨國學員', morning: '實戰工作坊 6｜提案發表與職涯活動', afternoon: '實戰工作坊 6｜提案發表與職涯活動', evening: '結業交流與跨文化慶祝' },
-      { day: 9, title: '賦歸返台', cohort: '全體學員', morning: '旅館退房並搭機返回台灣', afternoon: '搭機返回台灣', evening: '平安返抵國門' }
+      { day: 1, title: '啟程吉隆坡與入住', cohort: '台灣學員專屬', morning: '搭機前往馬來西亞（吉隆坡）並入住旅館', afternoon: '搭機前往馬來西亞（吉隆坡）並入住旅館', evening: '自由行程', img: 'assets/culture-02.jpg', caption: 'DAY 1｜抵達馬來西亞吉隆坡' },
+      { day: 2, title: '文化體驗與四國會師', cohort: '晚間起海外學員加入', morning: '馬來西亞文化體驗行程', afternoon: '馬來西亞文化體驗行程', evening: '實戰工作坊 0｜學員報到與團隊認識', img: 'assets/culture-01.jpg', caption: 'DAY 2｜吉隆坡文化體驗與四國學員報到' },
+      { day: 3, title: '團隊建立與合作訓練', cohort: '全體跨國學員', morning: '實戰工作坊 1｜團隊建立與合作訓練', afternoon: '實戰工作坊 1｜團隊建立與合作訓練', evening: '自由行程', img: 'assets/teamwork-01.jpg', caption: 'DAY 3｜團隊建立與跨文化協作挑戰' },
+      { day: 4, title: '企業參訪與問題拆解', cohort: '全體跨國學員', morning: '實戰工作坊 2｜企業參訪與問題拆解', afternoon: '實戰工作坊 2｜企業參訪與問題拆解', evening: '小組議題討論與整理', img: 'assets/enterprise-01.jpg', caption: 'DAY 4｜馬來西亞企業參訪（Pos Malaysia）' },
+      { day: 5, title: '需求確認與方案發想', cohort: '全體跨國學員', morning: '實戰工作坊 3｜需求確認與方案發想', afternoon: '實戰工作坊 3｜需求確認與方案發想', evening: '顧問諮詢與原型發想', img: 'assets/workshop-01.jpg', caption: 'DAY 5｜導師引導需求確認與方案發想' },
+      { day: 6, title: '方案微調與企業回饋', cohort: '全體跨國學員', morning: '實戰工作坊 4｜方案微調與企業回饋', afternoon: '實戰工作坊 4｜方案微調與企業回饋', evening: '依據企業代表建議迭代修正', img: 'assets/workshop-02.jpg', caption: 'DAY 6｜方案微調與企業代表深度對談' },
+      { day: 7, title: '最終提案製作與彩排', cohort: '全體跨國學員', morning: '實戰工作坊 5｜最終提案製作與彩排', afternoon: '實戰工作坊 5｜最終提案製作與彩排', evening: '全英文簡報演練與彩排', img: 'assets/workshop-01.jpg', caption: 'DAY 7｜最終全英文商業提案製作與彩排' },
+      { day: 8, title: '提案發表與職涯活動', cohort: '全體跨國學員', morning: '實戰工作坊 6｜提案發表與職涯活動', afternoon: '實戰工作坊 6｜提案發表與職涯活動', evening: '結業交流與跨文化慶祝', img: 'assets/workshop-03.jpg', caption: 'DAY 8｜最終提案發表與跨國結業交流' },
+      { day: 9, title: '賦歸返台', cohort: '全體學員', morning: '旅館退房並搭機返回台灣', afternoon: '搭機返回台灣', evening: '平安返抵國門', img: 'assets/workshop-03.jpg', caption: 'DAY 9｜滿載收穫賦歸返台' }
     ];
 
     let currentDayIndex = 0;
@@ -1062,6 +1265,8 @@
       document.getElementById('day-morning').textContent = item.morning;
       document.getElementById('day-afternoon').textContent = item.afternoon;
       document.getElementById('day-evening').textContent = item.evening;
+      document.getElementById('day-photo').src = item.img;
+      document.getElementById('day-photo-caption').textContent = item.caption;
 
       document.querySelectorAll('.day-pill').forEach((btn, i) => {
         if (i === idx) {
@@ -1088,7 +1293,7 @@
       renderDay((currentDayIndex + 1) % itineraryData.length);
     });
 
-    // 5. Toolkit Tabs Switching
+    // 6. Toolkit Tabs Switching
     document.querySelectorAll('.tool-tab').forEach(tab => {
       tab.addEventListener('click', () => {
         document.querySelectorAll('.tool-tab').forEach(t => {
@@ -1105,7 +1310,7 @@
       });
     });
 
-    // 6. Qualification Checklist Logic
+    // 7. Qualification Checklist Logic
     const qualChecks = document.querySelectorAll('.qual-check');
     const qualTitle = document.getElementById('qual-status-title');
     const qualDesc = document.getElementById('qual-status-desc');
@@ -1126,7 +1331,7 @@
       });
     });
 
-    // 7. Smart Filename Generator & Copy
+    // 8. Smart Filename Generator & Copy
     const nameInput = document.getElementById('applicant-name');
     const dateInput = document.getElementById('submit-date');
     const filenameOutput = document.getElementById('generated-filename');
@@ -1154,7 +1359,7 @@
       copyText('nxtfresh@saylingwen.org', '收件信箱');
     });
 
-    // 8. Attachment 1: Wendao Feedback Tasks Filter & Selection
+    // 9. Attachment 1: Wendao Feedback Tasks Filter & Selection
     const feedbackTasks = [
       { id: 1, cat: 'promo', tag: '計畫推廣', title: '推廣 NXT Fresh Program', desc: '透過社群媒體、溫叨網絡及企業資源協助招生宣傳，提升報名人數與公益效力。' },
       { id: 2, cat: 'promo', tag: '計畫推廣', title: '社群擴展與計畫曝光', desc: '運用個人影響力在社群平台、校園組織、企業內部提升計畫能見度。' },
@@ -1223,7 +1428,7 @@
       });
     });
 
-    // 9. FAQ Accordion
+    // 10. FAQ Accordion
     document.querySelectorAll('.faq-trigger').forEach(trigger => {
       trigger.addEventListener('click', () => {
         const item = trigger.parentElement;
