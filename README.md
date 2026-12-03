@@ -2,12 +2,17 @@
 
 線上部署網址：https://mars599gto.github.io/nxtfreshmy/
 
-## 檔案結構說明
-- `index.html`：完整一頁式互動網頁（已內嵌所有歷屆照片 Base64 編碼、CSS 與互動 JavaScript，單一檔案即可獨立運行，在 GitHub Pages 上 100% 不會破圖）。
-- `assets/`：歷屆馬來西亞海外班原始高畫質 `.jpg` 圖檔備份（共 8 張：`hero-team.jpg`、`workshop-01.jpg`、`workshop-02.jpg`、`workshop-03.jpg`、`culture-01.jpg`、`culture-02.jpg`、`enterprise-01.jpg`、`teamwork-01.jpg`），方便日後管理或替換。
+## 專案檔案結構
+- `index.html`：完整一頁式互動網頁（瑞士極簡商務風格設計，優先讀取 `assets/` 資料夾圖檔並內建 Base64 備援機制，確保在任何環境下 100% 零破圖）。
+- `assets/`：共 18 張最佳化 `.jpg` 實景圖檔：
+  - `hero-kl-towers.jpg`（首屏吉隆坡國油雙峰塔主視覺）
+  - `workshop-01.jpg` ~ `workshop-04.jpg`（歷屆工作坊紀實 4 張）
+  - `teamwork-01.jpg` ~ `teamwork-06.jpg`（歷屆報紙高塔與懸空橋團隊合作課程 6 張）
+  - `enterprise-01.jpg` ~ `enterprise-02.jpg`（Pos Malaysia 與 CloudMile 萬里雲企業參訪 2 張）
+  - `culture-01.jpg` ~ `culture-05.jpg`（皇家雪蘭莪、雙子星塔工藝裝置、黑風洞、沙嗲與肉骨茶文化體驗 5 張）
 
 ## GitHub Pages 快速發布步驟
-1. 登入 GitHub 並開啟儲存庫 **`mars599gto/nxtfreshmy`**。
-2. 點擊 **Add file → Upload files**。
-3. 將解壓縮後的 `index.html`（或整個資料夾內容）拖曳上傳，在下方輸入 Commit 訊息後點擊 **Commit changes**。
-4. 等待約 30–60 秒讓 GitHub Actions 完成部署，前往 `https://mars599gto.github.io/nxtfreshmy/` 並按 `Ctrl + F5`（Mac 為 `Cmd + Shift + R`）強制重新整理即可。
+1. 下載並解壓縮 `nxtfreshmy-v2-github-deploy.zip`。
+2. 前往 GitHub 儲存庫 **`mars599gto/nxtfreshmy`**，點擊 **Add file → Upload files**。
+3. 將解壓縮後的 `index.html`、`README.md` 與整個 `assets` 資料夾拖曳上傳，點擊 **Commit changes**。
+4. 等待約 30–60 秒完成自動部署後，前往 `https://mars599gto.github.io/nxtfreshmy/` 按 `Ctrl + F5`（Mac 為 `Cmd + Shift + R`）重新整理即可。
