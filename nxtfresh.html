@@ -1652,7 +1652,7 @@
           <circle cx="18" cy="18" r="3" fill="#333333" />
         </svg>
         <div>
-          <div class="brand-title">2027 NXT FRESH｜海外班</div>
+          <div class="brand-title"> NXT FRESH｜海外班</div>
           <div class="brand-sub">溫世仁文教基金會・馬來西亞吉隆坡</div>
         </div>
       </a>
@@ -1702,13 +1702,13 @@
         </div>
 
         <h1 class="hero-h1">
-          2027 NXT Fresh<br />
+          NXT Fresh<br />
           人才培育計畫｜<br />
           海外班課程
         </h1>
 
         <p class="hero-subtitle">
-          溫世仁文教基金會誠摯邀請 <strong>2020–2026 年台灣班結訓學員</strong>挑戰報名 2027 年海外班！前往<strong>馬來西亞吉隆坡</strong>，與來自<strong>香港、新加坡及馬來西亞</strong>的優秀青年跨文化交流、擔任小組長並肩實戰，完成真實企業提案任務。
+          溫世仁文教基金會誠摯邀請 <strong>2020–2026 年台灣班結訓學員</strong>挑戰報名海外班！前往<strong>馬來西亞吉隆坡</strong>，與來自<strong>香港、新加坡及馬來西亞</strong>的優秀青年跨文化交流、擔任小組長並肩實戰，完成真實企業提案任務。
         </p>
 
         <div class="hero-cta-group">
@@ -1736,7 +1736,7 @@
             <img
               src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=960&q=85"
               alt="跨國青年團隊在明亮現代辦公空間進行商業策略討論"
-              onerror="this.src='https://placehold.co/800x800/F8F9FA/333333?text=2027+NXT+Fresh+KL'"
+              onerror="this.src='https://placehold.co/800x800/F8F9FA/333333?text=NXT+Fresh+KL'"
             />
           </div>
 
@@ -1953,7 +1953,7 @@
               <input type="text" id="input-date" class="form-input" value="20270325" maxlength="8" />
             </div>
 
-            <div class="filename-output" id="generated-filename">2027海外班計畫書_溫世仁_20270325.pdf</div>
+            <div class="filename-output" id="generated-filename">海外班計畫書_溫世仁_20270325.pdf</div>
 
             <div class="copy-actions">
               <button type="button" id="copy-filename-btn" class="btn-primary" style="padding: 12px 16px; font-size: 0.875rem;">
@@ -2325,7 +2325,7 @@
     <div class="swiss-container">
       <div class="footer-grid">
         <div>
-          <div class="footer-col-title">2027 NXT Fresh 人才培育計畫｜海外班</div>
+          <div class="footer-col-title">NXT Fresh 人才培育計畫｜海外班</div>
           <p style="line-height: 1.7; max-width: 340px;">
             財團法人溫世仁文教基金會主辦，結合海內外資源與合作企業實務議題，培育具備跨文化領導力與實戰解題力之青年人才。
           </p>
@@ -2361,7 +2361,7 @@
 
       <div class="footer-bottom">
         <p>*本會保有最終修改、變更、活動解釋及取消本活動之權利，若有相關異動將會另行通知。</p>
-        <p>© 2027 財團法人溫世仁文教基金會 Sayling Wen Cultural &amp; Educational Foundation</p>
+        <p>© 財團法人溫世仁文教基金會 Sayling Wen Cultural &amp; Educational Foundation</p>
       </div>
     </div>
   </footer>
@@ -2518,7 +2518,7 @@
 
           if (checked === 4) {
             eligCard.classList.add('is-verified');
-            eligTitle.textContent = '恭喜！你完全符合 2027 海外班報名資格';
+            eligTitle.textContent = '恭喜！你完全符合海外班報名資格';
           } else {
             eligCard.classList.remove('is-verified');
             eligTitle.textContent = '請勾選左側 4 項報名條件';
@@ -2534,7 +2534,7 @@
       function updateFilename() {
         const cleanName = inputName.value.trim() || '溫世仁';
         const cleanDate = inputDate.value.trim().replace(/[^0-9]/g, '') || '20270325';
-        outputFilename.textContent = `2027海外班計畫書_${cleanName}_${cleanDate}.pdf`;
+        outputFilename.textContent = `海外班計畫書_${cleanName}_${cleanDate}.pdf`;
       }
 
       inputName.addEventListener('input', updateFilename);
@@ -2650,7 +2650,7 @@
           .filter((t) => selectedTaskIds.has(t.id))
           .map((t, i) => `${i + 1}. 【${t.cat}】${t.title}：${t.desc}`)
           .join('\n');
-        copyText(`【2027 NXT Fresh 海外班｜溫叨社群回饋任務靈感】\n${lines}`, `已複製 ${selectedTaskIds.size} 項回饋任務靈感`);
+        copyText(`【NXT Fresh 海外班｜溫叨社群回饋任務靈感】\n${lines}`, `已複製 ${selectedTaskIds.size} 項回饋任務靈感`);
       });
 
       renderTasksGrid();
